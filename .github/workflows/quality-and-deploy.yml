@@ -1,94 +1,135 @@
-name: SafePiple - Quality Gate, Secret Scan & Cloudflare Deploy
+name: AethexFlow SafePipeline - Quality Gate, Security & Web Deploy
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
-  deployments: write
+
+concurrency:
+  group: aethexflow-safe-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  # ==========================================
-  # JOB 1: SECURITY & HIDDEN SECRETS SCAN
-  # ==========================================
   security-audit:
-    name: Secret & Vulnerability Scan
+    name: Secret & Dependency Security Scan
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+
     steps:
-      - name: Checkout Full History
+      - name: Checkout full history
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Scan for Hidden Secrets & API Keys (Gitleaks)
+      - name: Gitleaks secret scan
         uses: gitleaks/gitleaks-action@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Check Package Vulnerabilities
-        run: npm audit --audit-level=high
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.18.3
 
-  # ==========================================
-  # JOB 2: CODE QUALITY, ERRORS & FAKE ELEMENTS CHECK
-  # ==========================================
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile=false
+
+      - name: Dependency vulnerability audit
+        run: pnpm audit --audit-level high
+
+
   code-quality:
-    name: Linting, Type-Check & Quality Control
+    name: Type Check & Production Build
     runs-on: ubuntu-latest
+    timeout-minutes: 25
+
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.18.3
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'npm'
+          node-version: 22
+          cache: pnpm
 
-      - name: Install Dependencies
-        run: npm ci
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile=false
 
-      - name: Check for Unused Code, Fake/Dummy Data & Lint Errors
-        run: npm run lint --if-present
+      - name: Type check all workspaces
+        run: pnpm typecheck
 
-      - name: TypeScript / Syntax Error Check
-        run: npx tsc --noEmit --if-present
+      - name: Run lint scripts where available
+        run: pnpm -r --if-present lint
 
-      - name: Run Automated Tests
-        run: npm test --if-present
+      - name: Run tests where available
+        run: pnpm -r --if-present test
 
-      - name: Verify Production Build
-        run: npm run build
+      - name: Build all workspaces
+        run: pnpm build
 
-  # ==========================================
-  # JOB 3: SAFE CLOUDFLARE DEPLOYMENT
-  # (Sirf tab chalega jab Job 1 aur Job 2 PASS honge)
-  # ==========================================
-  deploy-cloudflare:
-    name: Deploy to Cloudflare
-    needs: [security-audit, code-quality]
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+
+  deploy-web:
+    name: Deploy AethexFlow Web to Cloudflare Pages
+    needs:
+      - security-audit
+      - code-quality
+
+    if: >
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'push'
+
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    permissions:
+      contents: read
+      deployments: write
+
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.18.3
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'npm'
+          node-version: 22
+          cache: pnpm
 
-      - name: Install & Build Production Bundle
-        run: |
-          npm ci
-          npm run build
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile=false
 
-      - name: Deploy to Cloudflare
+      - name: Build web application
+        env:
+          VITE_API_URL: ${{ vars.PUBLIC_API_URL }}
+        run: pnpm --filter @aethexflow/web build
+
+      - name: Deploy web to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy ./dist --project-name=safepiple
+          command: >
+            pages deploy apps/web/dist
+            --project-name=aethexflow
