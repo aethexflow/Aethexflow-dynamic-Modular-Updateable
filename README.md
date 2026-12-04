@@ -1,22 +1,23 @@
 # AethexFlow
 
-A modular, provider-neutral AI runtime for AethexFlow.online.
+Modular, provider-neutral AI runtime & chat platform for AethexFlow.online.
 
-## v0.2 foundation
+## Included in v0.2 Base
 
-This repository contains the initial release architecture:
+- `packages/kernel`: `ModuleRegistry` (dependency graph + lifecycle), `FeatureFlagRegistry`, `EventBus`.
+- `packages/storage`: Persistent `JsonFileStore` for users, conversations, and messages.
+- `packages/providers`: Cloudflare Workers AI adapter using the configurable OpenAI-compatible API, plus optional provider adapter contracts.
+- `packages/api`: Runnable HTTP + SSE server (`/v1/auth/*`, `/v1/conversations/*`, `/v1/chat`, `/v1/chat/stream`, `/v1/models`, `/v1/health`) with `scrypt` password hashing and HMAC-SHA256 bearer tokens.
+- `apps/web`: Full streaming Chat UI with conversation sidebar, model selector, login/register, and runtime settings.
 
-- `packages/kernel`: module, capability, feature-flag, dependency, and lifecycle contracts.
-- `packages/providers`: provider adapter contracts, model manifests, health state, and routing policy types.
-- `packages/api`: framework-neutral chat and health API contracts.
-- `apps/web`: reserved web application workspace.
-
-The design keeps provider secrets, persistence, HTTP transport, and UI concerns outside the kernel so modules can be upgraded independently. Unknown capabilities and content blocks are preserved for forward compatibility.
-
-## Development
+## Quick Start
 
 ```bash
+cp .env.example .env
 pnpm install
-pnpm typecheck
 pnpm build
+pnpm test
+pnpm dev:api
 ```
+
+Configure `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`, and one or more comma-separated `CLOUDFLARE_AI_MODELS` values in `.env`. The API token remains server-side; it is never sent to the web client.

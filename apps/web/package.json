@@ -1,1 +1,14 @@
-{"name":"@aethexflow/web","version":"0.2.0","private":true,"type":"module","scripts":{"build":"rm -rf dist && mkdir -p dist && cp index.html dist/index.html","typecheck":"tsc --noEmit"},"devDependencies":{"typescript":"^5.7.2"}}
+{
+  "name": "@aethexflow/web",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node build.mjs && node -e \"import('node:fs').then(fs => { if (!fs.existsSync('dist/index.html')) process.exit(1); })\""
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,8 +1,8 @@
 node_modules/
 dist/
+data/
 .env
-.env.*
-!.env.example
-coverage/
-.wrangler/
+.env.local
+*.tsbuildinfo
 .DS_Store
+coverage/

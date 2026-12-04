@@ -3,13 +3,74 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="AethexFlow modular AI runtime" />
+    <meta name="description" content="AethexFlow modular AI workspace" />
     <title>AethexFlow</title>
+    <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>
-    <main>
-      <h1>AethexFlow</h1>
-      <p>The modular runtime foundation is ready.</p>
-    </main>
+  <body data-api-url="__API_URL__">
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <div class="brand"><span class="dot" id="health-dot"></span><strong>AethexFlow</strong><span class="ver">v0.2</span></div>
+          <button id="new-chat-btn" class="btn-secondary" type="button">+ New Chat</button>
+        </div>
+        <div class="conv-list" id="conv-list"></div>
+        <div class="sidebar-foot">
+          <div id="user-badge" class="muted small">Guest Mode</div>
+          <div class="foot-actions">
+            <button id="auth-open-btn" class="btn-ghost" type="button">Sign In</button>
+            <button id="settings-open-btn" class="btn-ghost" type="button">Settings</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div class="model-bar">
+            <label for="model-select" class="muted small">Model</label>
+            <select id="model-select"></select>
+          </div>
+          <span id="status-pill" class="pill">Connecting...</span>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite">
+          <div class="empty-state">
+            <h1>AethexFlow Runtime</h1>
+            <p>Select a model, connect your API or use Local Demo, and start chatting with persistent history.</p>
+          </div>
+        </section>
+
+        <form id="chat-form" class="composer">
+          <textarea id="prompt-input" rows="2" placeholder="Message AethexFlow... (Enter to send, Shift+Enter for newline)" required></textarea>
+          <button id="send-btn" type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <dialog id="settings-dialog" class="modal">
+      <form method="dialog" class="modal-card">
+        <h3>Runtime Settings</h3>
+        <label>API Base URL<input id="cfg-api-url" type="url" placeholder="https://api.example.com" /></label>
+        <div class="modal-actions">
+          <button id="cfg-save-btn" type="button">Save & Reconnect</button>
+          <button value="cancel" class="btn-ghost">Close</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="auth-dialog" class="modal">
+      <form method="dialog" class="modal-card">
+        <h3>Account</h3>
+        <label>Email<input id="auth-email" type="email" placeholder="you@domain.com" /></label>
+        <label>Password<input id="auth-password" type="password" placeholder="Min 6 characters" /></label>
+        <div class="modal-actions">
+          <button id="login-btn" type="button">Login</button>
+          <button id="register-btn" type="button" class="btn-secondary">Register</button>
+          <button value="cancel" class="btn-ghost">Close</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
   </body>
 </html>

@@ -1,4 +1,7 @@
 node_modules
 dist
+data
 .git
-.env*
+.env
+.env.local
+coverage
