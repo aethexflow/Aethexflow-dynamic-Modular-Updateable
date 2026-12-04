@@ -1,0 +1,1 @@
+{"name":"@aethexflow/api","version":"0.2.0","type":"module","exports":"./src/index.ts","scripts":{"build":"tsc --noEmit","typecheck":"tsc --noEmit"},"dependencies":{"@aethexflow/kernel":"workspace:*","@aethexflow/providers":"workspace:*"},"devDependencies":{"typescript":"^5.7.2"}}
