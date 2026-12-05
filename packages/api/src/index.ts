@@ -107,6 +107,20 @@ function extractText(msg: ChatMessage): string {
     .join('');
 }
 
+function decodeConversationCursor(value: string | null): number {
+  if (!value) return 0;
+  try {
+    const offset = Number.parseInt(Buffer.from(value, 'base64url').toString('utf8'), 10);
+    return Number.isSafeInteger(offset) && offset >= 0 ? offset : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function encodeConversationCursor(offset: number): string {
+  return Buffer.from(String(offset), 'utf8').toString('base64url');
+}
+
 export function createApiHandler(deps: ApiRuntimeDeps) {
   const version = deps.version ?? '0.2.0';
   const auth = deps.auth ?? new AuthService(process.env.AUTH_SECRET ?? randomBytes(32).toString('hex'));
@@ -192,7 +206,21 @@ export function createApiHandler(deps: ApiRuntimeDeps) {
       const userId = getUserId(req, auth);
 
       if (method === 'GET' && url.pathname === '/v1/conversations') {
-        sendJson(res, 200, { conversations: await deps.storage.listConversations(userId) });
+        const search = (url.searchParams.get('search') ?? '').trim().toLowerCase();
+        const requestedLimit = Number.parseInt(url.searchParams.get('limit') ?? '20', 10);
+        const limit = Number.isFinite(requestedLimit) ? Math.min(Math.max(requestedLimit, 1), 100) : 20;
+        const all = await deps.storage.listConversations(userId);
+        const filtered = search
+          ? all.filter((conversation) => conversation.title.toLowerCase().includes(search))
+          : all;
+        const offset = Math.min(decodeConversationCursor(url.searchParams.get('cursor')), filtered.length);
+        const conversations = filtered.slice(offset, offset + limit);
+        const nextOffset = offset + conversations.length;
+        sendJson(res, 200, {
+          conversations,
+          nextCursor: nextOffset < filtered.length ? encodeConversationCursor(nextOffset) : null,
+          total: filtered.length,
+        });
         return;
       }
 

@@ -3,6 +3,9 @@ const state = {
   token: localStorage.getItem('aethex_token') || '',
   conversationId: null,
   history: [],
+  conversationSearch: '',
+  conversationCursor: null,
+  conversationsHasMore: false,
 };
 
 const el = {
@@ -46,12 +49,15 @@ function renderMessages() {
   el.messages.scrollTop = el.messages.scrollHeight;
 }
 
-async function loadConversations() {
+async function loadConversations({ append = false } = {}) {
   try {
-    const res = await fetch(`${base()}/v1/conversations`, { headers: headers() });
+    const params = new URLSearchParams({ limit: '20' });
+    if (state.conversationSearch) params.set('search', state.conversationSearch);
+    if (append && state.conversationCursor) params.set('cursor', state.conversationCursor);
+    const res = await fetch(`${base()}/v1/conversations?${params}`, { headers: headers() });
     if (!res.ok) return;
     const data = await res.json();
-    el.convList.innerHTML = '';
+    if (!append) el.convList.innerHTML = '';
     for (const c of data.conversations ?? []) {
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -59,6 +65,17 @@ async function loadConversations() {
       btn.textContent = c.title || 'New Chat';
       btn.onclick = () => openConversation(c.id);
       el.convList.appendChild(btn);
+    }
+    state.conversationCursor = data.nextCursor || null;
+    state.conversationsHasMore = Boolean(state.conversationCursor);
+    el.convList.querySelector('.load-more')?.remove();
+    if (state.conversationsHasMore) {
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'load-more';
+      more.textContent = 'Load more';
+      more.onclick = () => loadConversations({ append: true });
+      el.convList.appendChild(more);
     }
   } catch { /* offline */ }
 }
@@ -109,6 +126,12 @@ el.newChatBtn.onclick = () => {
   renderMessages();
   loadConversations();
 };
+
+document.getElementById('conversation-search').addEventListener('input', (event) => {
+  state.conversationSearch = event.target.value.trim();
+  state.conversationCursor = null;
+  loadConversations();
+});
 
 el.form.onsubmit = async (e) => {
   e.preventDefault();

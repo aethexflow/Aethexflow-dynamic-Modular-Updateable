@@ -14,6 +14,10 @@
           <div class="brand"><span class="dot" id="health-dot"></span><strong>AethexFlow</strong><span class="ver">v0.2</span></div>
           <button id="new-chat-btn" class="btn-secondary" type="button">+ New Chat</button>
         </div>
+        <label class="search-box" for="conversation-search">
+          <span class="sr-only">Search conversations</span>
+          <input id="conversation-search" type="search" placeholder="Search conversations" autocomplete="off" />
+        </label>
         <div class="conv-list" id="conv-list"></div>
         <div class="sidebar-foot">
           <div id="user-badge" class="muted small">Guest Mode</div>
@@ -36,7 +40,7 @@
         <section id="messages" class="messages" aria-live="polite">
           <div class="empty-state">
             <h1>AethexFlow Runtime</h1>
-            <p>Select a model, connect your API or use Local Demo, and start chatting with persistent history.</p>
+            <p>Select an available Cloudflare Workers AI model and start chatting with persistent history.</p>
           </div>
         </section>
 
