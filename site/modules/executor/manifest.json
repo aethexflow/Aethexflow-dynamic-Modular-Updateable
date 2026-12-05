@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "enabled": true,
+  "entry": "index.mjs",
+  "id": "executor",
+  "title": "Aethi Executor",
+  "description": "Connect an authorized desktop runtime",
+  "order": 40,
+  "span": 1,
+  "capabilities": [
+    "device-pairing",
+    "task-submit",
+    "task-stop"
+  ],
+  "config": {
+    "endpoint": "/api/aethi-device",
+    "download": "/downloads/aethi-local.zip"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "include": [
+    "/api/recovery-audit",
+    "/api/aethi-assistant",
+    "/api/aethi-device",
+    "/api/membership",
+    "/api/mcp",
+    "/api/toolbox",
+    "/api/runtime-status",
+    "/api/module-registry",
+    "/api/module-release/*"
+  ],
+  "exclude": []
+}

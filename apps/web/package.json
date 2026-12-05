@@ -1,14 +1,22 @@
 {
   "name": "@aethexflow/web",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
-    "test": "node build.mjs && node -e \"import('node:fs').then(fs => { if (!fs.existsSync('dist/index.html')) process.exit(1); })\""
+    "build": "vite build",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "node -e \"if(!require('node:fs').existsSync('dist/index.html'))process.exit(1)\""
+  },
+  "dependencies": {
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
   },
   "devDependencies": {
-    "typescript": "^5.7.2"
+    "vite": "^6.3.6",
+    "typescript": "^5.7.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
   }
 }

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "connections",
+  "title": "API & MCP connections",
+  "order": 35,
+  "span": 1,
+  "enabled": true,
+  "version": "1.0.0",
+  "entry": "index.mjs",
+  "capabilities": [
+    "provider-discovery",
+    "runtime-status",
+    "mcp-endpoint"
+  ],
+  "config": {
+    "endpoint": "/api/runtime-status",
+    "mcpPath": "/api/mcp"
+  }
+}

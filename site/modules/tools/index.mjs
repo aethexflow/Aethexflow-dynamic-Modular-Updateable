@@ -1,0 +1,1 @@
+export function mount(ctx){const grid=ctx.el('div',null,'catalog');for(const group of ctx.config.groups||[]){const col=ctx.el('section');col.append(ctx.el('h3',group.title));for(const [name,path] of group.items||[]){const a=ctx.el('a',name,'button');a.href=ctx.local(path);col.append(a);}grid.append(col);}ctx.root.append(grid);}

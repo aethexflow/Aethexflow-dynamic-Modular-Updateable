@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Aethi AI assistant, free templates, local task commands and creator tools.">
+  <title>Aethi · AethexFlow AI</title>
+  <link rel="stylesheet" href="/launch-kit/launch.css">
+  <link rel="stylesheet" href="/aethi/command.css">
+  <script type="module" src="/aethi/command.mjs"></script>
+  <link rel="stylesheet" href="/aethi/assistant.css">
+  <script type="module" src="/aethi/assistant.mjs"></script>
+  <script type="module" src="/aethi/device-gateway.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">A</span>AethexFlow</a>
+    <nav aria-label="Workspace"><a href="/membership/">Membership & Creator Workspace</a><a href="/launch-kit/">Clip Launch Kit</a><a href="/downloads/aethi-local.zip" download>Download Aethi</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="kicker">AETHEXFLOW / AETHI</p>
+        <h1>AethexFlow Brain & Aethi execution<span>.</span></h1>
+        <p class="lede">Chat with a configured AI model, use reusable workflows, or run data tasks on your device. Public tools remain free; hosted AI has configured daily allowances. Optional membership access is available in the Creator Workspace.</p>
+      </div>
+    </section>
+    <nav class="aethi-nav" aria-label="Aethi sections"><a href="#assistant">AI assistant</a><a href="#templates">Templates</a><a href="#desktop">Desktop agent</a><a href="#commands">Local commands</a><a href="#aethi-tools">Tools</a></nav>
+    <section class="assistant-grid" id="assistant">
+      <section class="panel assistant-panel">
+        <p class="eyebrow">AETHI / AI ASSISTANT</p><h2>Ask Aethi</h2>
+        <p class="footnote">Hosted AI is optional. Your prompt, attached text and recent conversation are sent only to the provider you select. No automatic external actions or browsing.</p>
+        <div id="ai-conversation" class="ai-conversation" role="log" aria-live="polite" aria-label="Conversation"><p class="footnote">Ask a question, draft content, plan work or choose a template.</p></div>
+        <form id="ai-form" class="ai-form">
+          <label for="ai-provider">AI provider</label><select id="ai-provider" disabled><option value="">Checking hosted AI…</option></select>
+          <label for="ai-prompt">Message</label><textarea id="ai-prompt" rows="5" maxlength="12000" placeholder="Ask in English, Urdu or Roman Urdu" required></textarea>
+          <label for="ai-file">Optional text attachment (.txt, .md, .csv, .json, max 24 KB)<input id="ai-file" type="file" accept=".txt,.md,.csv,.json,text/plain,text/markdown,text/csv,application/json"></label>
+          <p class="footnote" id="ai-file-note">No attachment selected.</p>
+          <p id="ai-intent" class="footnote"></p>
+          <div id="ai-handoff" class="actions" hidden></div>
+          <div class="actions"><button id="ai-send" class="button primary" disabled>Send to selected AI</button><button id="ai-stop" type="button" class="button secondary" hidden>Stop waiting</button><button id="ai-clear" type="button" class="button secondary">Clear conversation</button></div>
+        </form>
+        <p id="ai-status" role="status" class="footnote">Checking hosted AI availability. Local commands below work without a provider.</p>
+        <a id="ai-export" class="button secondary" hidden download="aethi-conversation.txt">Export conversation</a>
+      </section>
+      <aside class="panel assistant-panel" id="templates">
+        <p class="eyebrow">WORKFLOW LIBRARY</p><h2>Original Aethi templates</h2><p class="footnote">302 task recipes and 240 playbooks. These are documented instructions, not granted tool permissions or automatic execution.</p>
+        <label for="template-search">Search workflows</label><input id="template-search" type="search" placeholder="e.g. research, audit, script" maxlength="100">
+        <label for="template-category">Category</label><select id="template-category"><option value="">All categories</option></select>
+        <label for="template-select">Template</label><select id="template-select" size="6" aria-label="Matching templates"></select>
+        <p id="template-count" role="status" class="footnote">Loading original catalogs…</p>
+        <div id="template-detail" class="template-detail"></div>
+        <label for="template-brief">Your task details</label><textarea id="template-brief" rows="4" maxlength="3000" placeholder="Topic, source, audience, desired output"></textarea>
+        <div class="actions"><button id="template-use" type="button" class="button primary" disabled>Use in Aethi</button><button id="template-copy" type="button" class="button secondary" disabled>Copy prompt</button></div>
+        <p id="template-status" role="status" class="footnote"></p>
+        <p><a href="/channel-audit/data/SOURCES-AND-LICENSES.md">Source registry and attribution</a></p>
+        <h3>Private local AI</h3><p class="footnote">Chat across multiple turns with a locally installed Ollama model. The conversation stays in the desktop app session, and you can save the full transcript. No website API key needed; model output depends on the installed model.</p><a class="button secondary" href="/downloads/aethi-local.zip" download>Download Aethi Local</a>
+      </aside>
+    </section>
+    <section class="panel assistant-panel run-history" id="desktop">
+      <p class="eyebrow">AETHI / LIVE DEVICE TASKS</p><h2>Connect through Aethi backend</h2>
+      <p class="footnote">Pair an enrolled desktop agent using the private controller code shown on that device. Your submitted goal is synced to the device, including revised instructions and Stop. The desktop owner chooses the automation scope locally. Never paste passwords or secrets into a task. No screen or files are uploaded.</p>
+      <label for="device-code">Private controller code</label><input id="device-code" type="password" autocomplete="off" maxlength="43" spellcheck="false">
+      <div class="actions"><button id="device-connect" type="button" class="button primary">Connect device</button><button id="device-revoke" type="button" class="button secondary" disabled>Revoke connection</button></div>
+      <p id="device-status" role="status" class="footnote">Not connected.</p>
+      <label for="device-goal">Task / updated intent</label><textarea id="device-goal" rows="4" maxlength="3000" placeholder="Describe the complete desired outcome, including changes to any previous task."></textarea>
+      <div class="actions"><button id="device-use" type="button" class="button secondary">Use current Aethi message</button><button id="device-submit" type="button" class="button primary" disabled>Send / revise task</button><button id="device-stop" type="button" class="button secondary" disabled>Stop task</button></div>
+      <p id="device-receipt" role="status" class="footnote">Revisions take effect before the next action; completed side effects cannot be undone automatically.</p>
+      <hr>
+      <p class="eyebrow">OFFLINE DRAFT HANDOFF</p>
+      <p class="footnote">No backend connection? Save a local draft and use Import task in the updated desktop agent. Review it before pressing Run Task. Do not use an older unauthenticated local bridge.</p>
+      <button id="device-export" type="button" class="button secondary">Download task draft</button>
+    </section>
+    <h2 id="commands" class="aethi-section-title">Run a local command</h2>
+    <div class="command-grid">
+      <form id="command-form" class="panel edit-panel">
+        <h2>Your command</h2>
+        <label for="command">What should Aethi do?</label>
+        <textarea id="command" rows="3" placeholder="Sort CSV by Name and remove duplicates"></textarea>
+        <div class="actions examples" aria-label="Example commands">
+          <button class="button secondary small" type="button" data-example="data">Clean and sort contacts</button>
+          <button class="button secondary small" type="button" data-example="video">Prepare a vertical video</button>
+          <button class="button secondary small" type="button" data-example="photo">Remove a background</button>
+        </div>
+        <div id="data-fields" hidden>
+          <label for="input-data">CSV or JSON input</label>
+          <textarea id="input-data" rows="7" spellcheck="false" placeholder="Paste just the data you want Aethi to use."></textarea>
+          <label for="file" class="button secondary small">Choose CSV or JSON<input id="file" class="visually-hidden" type="file" accept=".csv,.json,text/csv,application/json"></label>
+        </div>
+        <p id="plan" class="footnote">Aethi uses the command and the file you choose for it.</p>
+        <div class="actions">
+          <button id="run" type="submit" class="button primary">Run local data task</button>
+          <button id="cancel" type="button" class="button secondary" hidden>Cancel task</button>
+        </div>
+      </form>
+      <section class="panel result" aria-label="Task preview">
+        <p class="eyebrow">TASK PREVIEW</p><h2>Result and next step</h2>
+        <p id="task-status" role="status" aria-live="polite">Waiting for a command.</p>
+        <p id="task-mode" class="footnote"></p>
+        <pre id="output" hidden aria-label="Result preview"></pre>
+        <a id="next" class="button primary" hidden></a>
+        <button id="copy-result" type="button" class="button secondary" hidden>Copy full result</button>
+        <button id="reuse-result" type="button" class="button secondary" hidden>Use result as next input</button>
+        <span id="copy-status" class="footnote" role="status"></span>
+      </section>
+    </div>
+    <section class="panel run-history" id="aethi-tools"><h2>Free creator and business tools</h2><p class="footnote">Prepare creator prompts or process multiple images without uploading them.</p><div class="actions"><a class="button primary" href="/channel-audit/">Free workspace &amp; 542 templates</a><a class="button secondary" href="/image-batch/">Batch image studio</a><a class="button secondary" href="/creator-recipes/">Creator recipes</a><a class="button secondary" href="/automation-bots/">Browse downloadable bots</a></div></section>
+    <details class="panel run-history" id="aethi-run-history">
+      <summary>Local run history</summary>
+      <p class="footnote">Run history stores local task type, status and time in this browser. It is not evidence of cloud execution. Editor handoffs do not count as completed tasks.</p>
+      <p id="local-empty" class="footnote">No local runs on this browser yet.</p>
+      <ul id="local-runs" class="run-list" hidden></ul>
+      <a id="export-runs" class="button secondary small" download="aethi-local-runs.json" hidden>Download history as JSON</a>
+      <button id="clear-runs" type="button" class="button secondary small" hidden>Clear local history</button>
+    </details>
+    <details class="panel run-history" id="device-info">
+      <summary>Device ID</summary>
+      <p id="device-note" class="footnote">Aethi uses a local ID for this browser’s task history.</p>
+      <code id="device-id"></code>
+    </details>
+  </main>
+</body></html>

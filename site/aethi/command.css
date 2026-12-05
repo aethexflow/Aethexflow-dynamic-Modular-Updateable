@@ -1,0 +1,23 @@
+.intro{grid-template-columns:1fr}
+h1{max-width:900px}
+.command-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:16px;align-items:start}
+.command-grid h2{margin:0 0 12px}
+.command-grid label:not(.button){margin:0 0 6px}
+.command-grid textarea{margin-bottom:6px}
+.examples{margin:4px 0 13px}
+#data-fields{margin:14px 0}
+#command-form>.actions:last-child,#next{margin-top:14px}
+#task-status{font-size:1rem;line-height:1.45}
+#task-status[data-kind="error"]{color:#a81230}
+#output{max-height:24rem;overflow:auto;padding:12px;background:#f7f7f9;border:1px solid #dedee7;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){.command-grid{grid-template-columns:minmax(0,1fr)}}
+.run-history{margin-top:16px}
+.run-history summary{cursor:pointer;font-weight:750;width:fit-content}
+.run-list{list-style:none;padding:0;margin:8px 0 10px}
+.run-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;border-bottom:1px solid var(--line);padding:9px 0}
+.run-list time{grid-column:1/-1;color:var(--muted);font-size:.82rem}
+.run-status{padding:3px 8px;border-radius:8px;background:#f2f2f6;font-size:.78rem;font-weight:700}
+.run-status[data-status=completed]{background:#eaf5ed;color:#206047}
+.run-status[data-status=failed]{background:#fdeff2;color:#9b1a33}
+
+#device-id{display:block;font-size:.88rem;margin-top:8px;overflow-wrap:anywhere}

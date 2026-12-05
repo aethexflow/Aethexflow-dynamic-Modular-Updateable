@@ -1,0 +1,17 @@
+.launch-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,30%);min-width:0;min-height:138px;gap:12px;align-items:stretch;overflow:hidden;border-radius:20px;border:1px solid #6d3543;background:linear-gradient(105deg,#231923,#351b2c);color:white;margin:1rem 0;text-decoration:none;box-shadow:0 4px 12px #1d0e1825}
+.launch-entry:focus-visible{outline:3px solid #ed4061;outline-offset:3px}
+.launch-entry__text{padding:18px 0 18px clamp(15px,3vw,27px);display:grid;gap:6px;align-content:center}
+.launch-entry strong{font-size:clamp(1.2rem,2.5vw,1.75rem);font-weight:800;line-height:1.12;letter-spacing:-.035em}
+.launch-entry p{margin:0;font-size:.88rem;line-height:1.35;color:#ffe4ec;max-width:46ch}
+.launch-entry__cta{width:fit-content;margin-top:4px;padding:5px 9px;color:#fff;background:#c7193b;border-radius:8px;font-size:.8rem;font-weight:750}
+.launch-entry:hover .launch-entry__cta{background:#e53355}
+.launch-entry__photo{height:100%;width:100%;min-width:0;object-fit:cover;object-position:55% 54%;aspect-ratio:1.7;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+@media(max-width:520px){.launch-entry{grid-template-columns:minmax(0,1fr) 74px;gap:5px}.launch-entry__text{padding-top:14px;padding-bottom:14px}.launch-entry__photo{object-position:52% 50%}}
+.aethi-download{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px;font-size:.8rem}
+.aethi-download__button{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:11px;background:#bd1737;color:#fff;text-decoration:none;font-size:.88rem;font-weight:800}
+.aethi-download__button:hover{background:#a91330}
+.aethi-download__button:focus-visible,.aethi-download__hash:focus-visible{outline:3px solid #ed4061;outline-offset:3px}
+.aethi-download__hash{text-decoration:underline;text-underline-offset:2px}
+.aethi-command__button{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid currentColor;border-radius:11px;text-decoration:none;font-size:.88rem;font-weight:800}
+.aethi-command__button:hover{color:#d61936}
+.aethi-command__button:focus-visible{outline:3px solid #ed4061;outline-offset:3px}

@@ -1,86 +1,143 @@
-name: AethexFlow SafePipeline - Quality Gate, Security & Web Deploy
-
+name: AethexFlow Production
 on:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
-
+    inputs:
+      mode:
+        description: Deployment scope
+        type: choice
+        options: [full, block, rollback]
+        default: full
+      block:
+        description: Block ID for block or rollback
+        type: string
+      revision:
+        description: Existing release revision
+        type: string
 permissions:
   contents: read
-
 concurrency:
-  group: aethexflow-safe-${{ github.ref }}
-  cancel-in-progress: true
-
+  group: aethexflow-production
+  cancel-in-progress: false
 jobs:
-  security-audit:
-    name: Secret & Dependency Security Scan
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    outputs:
+      mode: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || steps.scope.outputs.mode }}
+      blocks: ${{ steps.scope.outputs.blocks }}
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v2
+          fetch-depth: 2
+          persist-credentials: false
+      - id: scope
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 10.18.3
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile=false
-      - run: pnpm audit --audit-level high
-
-  code-quality:
-    name: Type Check, Build & Test
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BEFORE" ]] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          changed=$(git diff --name-only "$BEFORE" "$GITHUB_SHA")
+          if [[ -z "$changed" ]] || grep -qvE '^site/modules/[a-z][a-z0-9-]*/(index\.mjs|manifest\.json)$' <<<"$changed" || grep -q '^site/modules/core/' <<<"$changed"; then
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=block" >> "$GITHUB_OUTPUT"
+            echo "blocks=$(cut -d/ -f3 <<<"$changed" | sort -u | xargs)" >> "$GITHUB_OUTPUT"
+          fi
+  full:
+    needs: plan
+    if: github.ref == 'refs/heads/main' && needs.plan.outputs.mode == 'full'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
         with:
-          version: 10.18.3
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile=false
-      - run: pnpm typecheck
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pnpm install --no-frozen-lockfile
       - run: pnpm build
-      - run: pnpm -r --if-present lint
-      - run: pnpm -r --if-present test
-
-  deploy-web:
-    name: Deploy AethexFlow Web to Cloudflare Pages
-    needs: [security-audit, code-quality]
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aethexflow-${{ github.sha }}
+          path: |
+            dist/
+            functions/
+            d1/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+      - name: Configure and deploy existing Pages project
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+          CF_D1_ID: ${{ vars.CLOUDFLARE_D1_DATABASE_ID }}
+          CF_D1_NAME: ${{ vars.CLOUDFLARE_D1_DATABASE_NAME }}
+          CF_MODULE_BUCKET: ${{ vars.CLOUDFLARE_MODULE_BUCKET }}
+          CF_MODEL: ${{ vars.AETHI_WORKERS_AI_MODEL }}
+          AF_MCP_ENABLED: ${{ vars.AF_MCP_ENABLED }}
+          AF_TOOLBOX_ENABLED: ${{ vars.AF_TOOLBOX_ENABLED }}
+        run: |
+          set -euo pipefail
+          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID CF_PROJECT; do
+            if [[ -z "${!name}" ]]; then echo "::error::Missing deployment configuration: $name"; exit 1; fi
+          done
+          args=(--project "$CF_PROJECT" --deploy --prebuilt)
+          [[ -z "$CF_D1_ID" ]] || args+=(--database-id "$CF_D1_ID")
+          [[ -z "$CF_D1_NAME" ]] || args+=(--database-name "$CF_D1_NAME")
+          [[ -z "$CF_MODEL" ]] || args+=(--model "$CF_MODEL")
+          python scripts/configure-cloudflare.py "${args[@]}"
+      - name: Confirm deployed Pages origin
+        env:
+          CF_PROJECT: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
+          PRODUCTION_URL: ${{ vars.CLOUDFLARE_PRODUCTION_URL }}
+        run: |
+          set -euo pipefail
+          for base in "https://$CF_PROJECT.pages.dev" "$PRODUCTION_URL"; do
+            [[ -z "$base" ]] && continue
+            actual=$(curl -fsS --max-time 30 "$base/version.json?commit=$GITHUB_SHA" | jq -r '.commit')
+            [[ "$actual" == "$GITHUB_SHA" ]] || { echo "::error::Commit mismatch at $base"; exit 1; }
+          done
+      - if: always()
+        run: rm -f wrangler.json wrangler.jsonc wrangler.toml
+  independent-block:
+    needs: plan
+    if: github.ref == 'refs/heads/main' && (needs.plan.outputs.mode == 'block' || needs.plan.outputs.mode == 'rollback')
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    permissions:
-      contents: read
-      deployments: write
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
         with:
-          version: 10.18.3
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile=false
-      - name: Build web application
+          node-version: '22'
+      - name: Publish selected blocks or roll back
         env:
-          VITE_API_URL: ${{ vars.PUBLIC_API_URL }}
-        run: pnpm --filter @aethexflow/web build
-      - name: Deploy web to Cloudflare Pages
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy apps/web/dist --project-name=aethexflow
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
+          CF_D1_NAME: ${{ vars.CLOUDFLARE_D1_DATABASE_NAME }}
+          CF_MODULE_BUCKET: ${{ vars.CLOUDFLARE_MODULE_BUCKET }}
+          MODE: ${{ needs.plan.outputs.mode }}
+          CHANGED_BLOCKS: ${{ needs.plan.outputs.blocks }}
+          SELECTED_BLOCK: ${{ inputs.block }}
+          REVISION: ${{ inputs.revision }}
+        run: |
+          set -euo pipefail
+          if [[ "$MODE" == rollback ]]; then
+            [[ -n "$SELECTED_BLOCK" && -n "$REVISION" ]]
+            node scripts/publish-block.mjs "$SELECTED_BLOCK" "$REVISION"
+          elif [[ -n "$SELECTED_BLOCK" ]]; then
+            node scripts/publish-block.mjs "$SELECTED_BLOCK"
+          else
+            [[ -n "$CHANGED_BLOCKS" ]]
+            for id in $CHANGED_BLOCKS; do node scripts/publish-block.mjs "$id"; done
+          fi

@@ -1,0 +1,34 @@
+name = "aethexflow-aethi-tasks"
+main = "./worker.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+# Optional comma-separated HTTPS public origins for a trusted proxy deployment.
+# [vars]
+# AETHI_ALLOWED_ORIGINS = "https://aethexflow.online"
+
+[observability]
+enabled = true
+
+[triggers]
+crons = ["17 * * * *"]
+
+[[d1_databases]]
+binding = "AETHI_DB"
+database_name = "aethexflow-aethi-tasks"
+database_id = "REPLACE_WITH_D1_ID"
+migrations_dir = "./migrations"
+
+[[queues.producers]]
+queue = "aethexflow-aethi-tasks"
+binding = "AETHI_QUEUE"
+
+[[queues.consumers]]
+queue = "aethexflow-aethi-tasks"
+max_batch_size = 1
+max_batch_timeout = 2
+max_retries = 5
+
+[[services]]
+binding = "AETHI_AUTH"
+service = "REPLACE_WITH_ACCOUNT_SESSION_WORKER"

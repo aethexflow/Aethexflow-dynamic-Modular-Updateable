@@ -1,0 +1,54 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/admin-gateway-secret
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/admin-gateway-secret/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/api/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(self), geolocation=()
+
+/version.json
+  Cache-Control: no-store
+
+/
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/chat/*
+  Cache-Control: no-cache
+
+/membership/*
+  Cache-Control: no-cache
+
+/modules/registry.json
+  Cache-Control: no-store
+
+/modules/layout.json
+  Cache-Control: no-store
+
+/modules/core/*
+  Cache-Control: no-cache
+
+/modules/releases/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/workspace-assets/*
+  Cache-Control: public, max-age=31536000, immutable

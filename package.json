@@ -1,18 +1,23 @@
 {
   "name": "@aethexflow/platform",
   "private": true,
-  "version": "0.2.0",
+  "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.18.3",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22"
   },
   "scripts": {
-    "build": "pnpm -r build",
+    "build": "pnpm --filter @aethexflow/web build && node scripts/build.mjs",
+    "build:packages": "pnpm -r --filter './packages/**' build",
     "typecheck": "pnpm -r typecheck",
     "lint": "pnpm -r --if-present lint",
     "test": "pnpm -r --if-present test",
     "dev:api": "pnpm --filter @aethexflow/api start",
-    "dev:web": "pnpm --filter @aethexflow/web build"
+    "dev:web": "pnpm --filter @aethexflow/web dev"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1",
+    "pdfjs-dist": "6.5.438"
   }
 }

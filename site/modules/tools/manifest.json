@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "enabled": true,
+  "entry": "index.mjs",
+  "id": "tools",
+  "title": "Tools & bots",
+  "description": "Existing functional tools and workflows",
+  "order": 50,
+  "span": 2,
+  "capabilities": [
+    "tool-catalog"
+  ],
+  "config": {
+    "groups": [
+      {
+        "title": "Creator",
+        "items": [
+          [
+            "Clip Launch Kit",
+            "/launch-kit/"
+          ],
+          [
+            "Video Studio",
+            "/video-studio/"
+          ],
+          [
+            "Image Batch",
+            "/image-batch/"
+          ],
+          [
+            "Creator recipes",
+            "/creator-recipes/"
+          ]
+        ]
+      },
+      {
+        "title": "Automation",
+        "items": [
+          [
+            "Tools workspace",
+            "/tools/"
+          ],
+          [
+            "Automation bots",
+            "/automation-bots/"
+          ],
+          [
+            "Bot library",
+            "/bots/"
+          ],
+          [
+            "Workflow graph",
+            "/dag/"
+          ],
+          [
+            "Local commands & templates",
+            "/aethi/#commands"
+          ],
+          [
+            "Channel audit",
+            "/channel-audit/"
+          ]
+        ]
+      },
+      {
+        "title": "Platform",
+        "items": [
+          [
+            "Existing AI workspace",
+            "/aethi/"
+          ],
+          [
+            "Settings",
+            "/settings/"
+          ],
+          [
+            "Documentation",
+            "/docs/"
+          ],
+          [
+            "Service status",
+            "/status/"
+          ],
+          [
+            "Privacy",
+            "/privacy/"
+          ],
+          [
+            "Security",
+            "/security/"
+          ],
+          [
+            "Terms",
+            "/terms/"
+          ],
+          [
+            "Legacy workspace",
+            "/legacy/"
+          ]
+        ]
+      }
+    ]
+  }
+}

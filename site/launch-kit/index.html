@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f9">
+  <meta name="description" content="Turn your footage into a captioned short, a cover, and a handoff kit you can share with a client.">
+  <title>Clip Launch Kit · AethexFlow</title>
+  <link rel="stylesheet" href="/launch-kit/launch.css">
+  <script type="module" src="/launch-kit/launch.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">A</span>AethexFlow</a>
+    <nav aria-label="Workspace"><a href="/">Workspace</a><a href="/video-studio/">Media Studio</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="kicker">AETHEXFLOW / CLIP LAUNCH KIT</p>
+        <h1>Turn one clip into<br>a launch kit<span>.</span></h1>
+        <p class="lede">Frame a short for your audience, check the captions on screen, and hand off the finished video, cover, and posting copy in one download.</p>
+        <div class="actions">
+          <label class="button primary" for="source-file">Choose a video<input id="source-file" type="file" accept="video/*,.mp4,.mov,.webm,.m4v" class="visually-hidden"></label>
+          <button id="load-demo" class="button secondary" type="button">Try the sample</button>
+          <label class="button secondary" for="draft-file">Import Aethi draft<input id="draft-file" type="file" accept=".json,application/json" class="visually-hidden"></label>
+        </div>
+      </div>
+      <div class="deliverables">
+        <p>Inside your download</p>
+        <ul><li>Captioned video</li><li>Cover image and SRT captions</li><li>Posting copy</li><li>Browser-ready review page</li></ul>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section id="workbench" class="workbench" aria-label="Clip workbench">
+      <article class="panel preview-panel">
+        <div class="panel-head">
+          <div><p class="eyebrow">PREVIEW</p><h2>See the cut as you edit</h2></div>
+          <label class="toggle"><input id="guides" type="checkbox" checked> Caption guide</label>
+        </div>
+        <div class="formats" role="group" aria-label="Output aspect ratio">
+          <button type="button" data-format="portrait" aria-pressed="true">9:16 <span>Vertical</span></button>
+          <button type="button" data-format="square" aria-pressed="false">1:1 <span>Square</span></button>
+          <button type="button" data-format="landscape" aria-pressed="false">16:9 <span>Wide</span></button>
+        </div>
+        <div class="stage">
+          <div id="frame" class="frame" data-format="portrait">
+            <canvas id="preview" width="720" height="1280" aria-label="Live video preview"></canvas>
+            <div id="empty" class="empty"><span aria-hidden="true">▶</span><strong>Your clip goes here</strong><small>Choose a video or try the sample.</small></div>
+            <div id="safe-area" hidden aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="transport">
+          <button id="play" type="button" class="button primary" disabled>Play clip</button>
+          <input id="seek" type="range" min="0" max="0" step="0.01" value="0" aria-label="Clip preview position" disabled>
+          <output id="time">0:00 / 0:00</output>
+        </div>
+        <p class="footnote">The dashed caption guide appears only in this preview.</p>
+      </article>
+
+      <div class="settings">
+        <article class="panel edit-panel">
+          <div class="panel-head"><div><p class="eyebrow">EDIT</p><h2>Frame and trim</h2></div><p id="source-label" class="file-label">No video loaded</p></div>
+          <fieldset id="cut-controls" disabled>
+            <div class="field-row">
+              <label>Start (seconds)<input id="in" type="number" min="0" value="0" step="0.1"></label>
+              <label>End (seconds)<input id="out" type="number" min="0" value="0" step="0.1"></label>
+            </div>
+            <label>Framing<select id="fit"><option value="fill">Fill frame</option><option value="fit">Fit entire source</option></select></label>
+            <label id="position-row">Crop position<input id="position" type="range" min="0" max="100" value="50"></label>
+            <label class="toggle"><input id="audio" type="checkbox" checked> Include source audio</label>
+          </fieldset>
+        </article>
+        <article class="panel edit-panel">
+          <div class="panel-head"><div><p class="eyebrow">CAPTIONS</p><h2>Make it readable</h2></div><label class="button secondary small" for="subtitle-file">Import SRT<input id="subtitle-file" type="file" class="visually-hidden" accept=".srt,text/plain"></label></div>
+          <label>Opening title <span class="optional">optional</span><input id="hook" type="text" maxlength="65" placeholder="What should viewers notice first?"></label>
+          <div id="captions"></div>
+          <button class="button secondary small" id="add-caption" type="button">Add a caption</button>
+          <p class="footnote">Caption times start at 0 for the selected cut. The opening title appears for the first three seconds.</p>
+        </article>
+        <article class="panel edit-panel">
+          <div class="panel-head"><div><p class="eyebrow">HANDOFF</p><h2>Package the launch</h2></div></div>
+          <label>Project name<input id="project-name" type="text" maxlength="80" placeholder="Name this launch"></label>
+          <label>Posting copy<textarea id="copy" rows="3" maxlength="3000" placeholder="Write the post or add a note for your client"></textarea></label>
+          <div class="actions export-actions">
+            <button id="export" type="button" class="button primary" disabled>Export launch kit</button>
+            <button id="cancel" type="button" class="button secondary" hidden>Cancel export</button>
+            <a id="download-again" class="button secondary" hidden>Download again</a>
+          </div>
+          <progress id="progress" max="100" value="0" aria-label="Video export progress" hidden></progress>
+          <p class="footnote" id="export-detail">Video files stay in this tab. Export takes roughly as long as the selected clip.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><a href="/">AethexFlow workspace</a><span>Built for turning footage into a deliverable.</span></footer>
+</body>
+</html>

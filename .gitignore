@@ -6,3 +6,7 @@ data/
 *.tsbuildinfo
 .DS_Store
 coverage/
+wrangler.json
+wrangler.jsonc
+wrangler.toml
+.wrangler/

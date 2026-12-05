@@ -1,0 +1,5224 @@
+{
+  "schema": "aethex.task-playbooks.v1",
+  "date": "2026-09-17",
+  "scope": "Public/commercial AethexFlow AI only; never Aethex Council",
+  "claim": "curated starter playbooks and official reference catalog; not comprehensive knowledge and not live memory",
+  "total_playbooks": 240,
+  "total_sources": 31,
+  "source_content_policy": "References only; official documentation and O*NET raw datasets are NOT bulk-downloaded or copied into this package.",
+  "source_attribution": "O*NET 31.0 Database, U.S. Department of Labor, Employment and Training Administration, CC BY 4.0. This starter contains original task methods, not a redistributed copy of O*NET task statements. USDOL/ETA did not review or endorse AethexFlow AI.",
+  "sources": [
+    {
+      "id": "onet-tasks",
+      "title": "O*NET 31.0 task statements (18,838; download index)",
+      "url": "https://www.onetcenter.org/dictionary/31.0/csv/task_statements.html",
+      "rights": "CC BY 4.0; attribution required",
+      "ingestion": "catalog_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "onet-software",
+      "title": "O*NET 31.0 software skills (31,821; download index)",
+      "url": "https://www.onetcenter.org/dictionary/31.0/csv/software_skills.html",
+      "rights": "CC BY 4.0; attribution required",
+      "ingestion": "catalog_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "onet-links",
+      "title": "O*NET tasks mapped to detailed work activities",
+      "url": "https://www.onetcenter.org/dictionary/31.0/csv/tasks_to_dwas.html",
+      "rights": "CC BY 4.0; attribution required",
+      "ingestion": "catalog_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "onet-license",
+      "title": "O*NET 31.0 data license",
+      "url": "https://www.onetcenter.org/license_db.html",
+      "rights": "CC BY 4.0; attribute USDOL/ETA",
+      "ingestion": "reference",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "esco",
+      "title": "EU ESCO occupations and skills downloads",
+      "url": "https://esco.ec.europa.eu/en/use-esco/download",
+      "rights": "Consult source terms before redistribution",
+      "ingestion": "catalog_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "mslearn",
+      "title": "Microsoft Learn technical documentation directory",
+      "url": "https://learn.microsoft.com/en-us/docs/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "workspace",
+      "title": "Google Workspace official cheat sheets and guides",
+      "url": "https://support.google.com/a/users/answer/13967034?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "gmail",
+      "title": "Official Gmail learning center",
+      "url": "https://support.google.com/a/users/answer/9259748",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "drive",
+      "title": "Official Google Drive guide",
+      "url": "https://support.google.com/a/users/answer/9300017?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "sheets",
+      "title": "Official Google Sheets starter",
+      "url": "https://support.google.com/a/users/answer/10665104?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "yt-upload",
+      "title": "YouTube upload workflow",
+      "url": "https://support.google.com/youtube/answer/57407?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "yt-analytics",
+      "title": "YouTube analytics guide",
+      "url": "https://support.google.com/youtube/answer/9002587?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "google-seo",
+      "title": "Google Search Central documentation",
+      "url": "https://developers.google.com/search/docs",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "mdn",
+      "title": "MDN web developer guides",
+      "url": "https://developer.mozilla.org/en-US/docs/MDN/Guides",
+      "rights": "CC BY-SA for most content; only linking here",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "python",
+      "title": "Python official docs",
+      "url": "https://docs.python.org/3/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "github-flow",
+      "title": "GitHub flow guide",
+      "url": "https://docs.github.com/en/get-started/git-basics/git-workflows",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "github-actions",
+      "title": "GitHub Actions guide",
+      "url": "https://docs.github.com/en/actions/get-started/understand-github-actions",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "netlify-deploy",
+      "title": "Netlify deployment documentation",
+      "url": "https://docs.netlify.com/deploy/deploy-overview/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "netlify-env",
+      "title": "Netlify environment variables guide",
+      "url": "https://docs.netlify.com/build/environment-variables/overview/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "netlify-functions",
+      "title": "Netlify functions guide",
+      "url": "https://docs.netlify.com/build/functions/overview/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "supabase-auth",
+      "title": "Supabase authentication documentation",
+      "url": "https://supabase.com/docs/guides/auth",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "supabase-rls",
+      "title": "Supabase Postgres row-level security",
+      "url": "https://supabase.com/docs/guides/database/postgres/row-level-security",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "playwright",
+      "title": "Playwright browser automation locators",
+      "url": "https://playwright.dev/docs/locators",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "ffmpeg",
+      "title": "FFmpeg and ffprobe official documentation",
+      "url": "https://www.ffmpeg.org/documentation.html",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "owasp",
+      "title": "OWASP Web Security Testing Guide",
+      "url": "https://owasp.org/projects/web-security-testing-guide",
+      "rights": "CC BY-SA; only linking here",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "docker",
+      "title": "Docker starter guides",
+      "url": "https://docs.docker.com/get-started/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "analytics",
+      "title": "Google Analytics reports help",
+      "url": "https://support.google.com/analytics/answer/9212670?hl=en",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "wp",
+      "title": "WordPress theme developer handbook",
+      "url": "https://developer.wordpress.org/themes/",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "stripe",
+      "title": "Stripe Checkout quickstarts",
+      "url": "https://docs.stripe.com/payments/checkout/quickstarts",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "search-operators",
+      "title": "Google search documentation + SEO reference",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?rd=1&visit_id=639248340942624794-830484566",
+      "rights": "Linked reference, not copied",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    },
+    {
+      "id": "awesome-dev",
+      "title": "Curated dev tools lists (third-party; validate independently)",
+      "url": "https://github.com/athivvat/awesome-devtools",
+      "rights": "Linked index only; check each tool/license",
+      "ingestion": "linked_only",
+      "checked_date": "2026-09-17",
+      "text_downloaded": false
+    }
+  ],
+  "playbooks": [
+    {
+      "id": "research/search-an-unfamiliar-topic",
+      "category": "research",
+      "title": "Search an unfamiliar topic",
+      "steps": [
+        "Define exact question and date",
+        "search authoritative and independent sources",
+        "compare publication dates and disagreements",
+        "write supported summary with source URLs"
+      ],
+      "verification": "Claims cited and uncertainty visible",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/find-current-product-information",
+      "category": "research",
+      "title": "Find current product information",
+      "steps": [
+        "Identify exact model and region",
+        "use official specs and current listings",
+        "compare warranty, availability and prices",
+        "mark unverified offers"
+      ],
+      "verification": "Specs sourced and dated",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/check-a-factual-claim",
+      "category": "research",
+      "title": "Check a factual claim",
+      "steps": [
+        "Locate original claim",
+        "retrieve primary source",
+        "cross-check with independent evidence",
+        "record what is and is not established"
+      ],
+      "verification": "Verifiable primary-source citations",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/compare-two-methods",
+      "category": "research",
+      "title": "Compare two methods",
+      "steps": [
+        "Define identical constraints",
+        "obtain both documented procedures",
+        "compare compatibility and effort",
+        "test smallest feasible example"
+      ],
+      "verification": "Comparison cites criteria and measured evidence",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/find-a-tutorial",
+      "category": "research",
+      "title": "Find a tutorial",
+      "steps": [
+        "Identify task and software version",
+        "prioritize maintainer documentation",
+        "select up-to-date instructions",
+        "confirm prerequisites"
+      ],
+      "verification": "Applicable version and steps listed",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/research-competitors",
+      "category": "research",
+      "title": "Research competitors",
+      "steps": [
+        "Identify products and regions",
+        "inspect official feature/pricing pages",
+        "record dated snapshots",
+        "separate claims from verified tests"
+      ],
+      "verification": "Date-stamped evidence table",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/summarize-a-webpage",
+      "category": "research",
+      "title": "Summarize a webpage",
+      "steps": [
+        "Obtain authorized page text",
+        "record author/date/link",
+        "outline key claims in new words",
+        "distinguish quotations and inferences"
+      ],
+      "verification": "Faithful summary and source",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/research-academic-papers",
+      "category": "research",
+      "title": "Research academic papers",
+      "steps": [
+        "Define question",
+        "search scholarly indexes",
+        "review abstract and methods",
+        "inspect evidence and limitations",
+        "cite DOI or publication"
+      ],
+      "verification": "Method and limitations included",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/build-a-bibliography",
+      "category": "research",
+      "title": "Build a bibliography",
+      "steps": [
+        "Collect source metadata",
+        "remove duplicates",
+        "validate title/author/date",
+        "format citations consistently"
+      ],
+      "verification": "Working source identifiers",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "research/create-a-research-brief",
+      "category": "research",
+      "title": "Create a research brief",
+      "steps": [
+        "State scope and decision",
+        "collate verified findings",
+        "identify gaps",
+        "give practical actions with confidence labels"
+      ],
+      "verification": "Brief includes evidence and open questions",
+      "source_ids": [
+        "onet-tasks",
+        "search-operators"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/open-and-inspect-a-website",
+      "category": "web-navigation",
+      "title": "Open and inspect a website",
+      "steps": [
+        "Validate URL and ownership",
+        "open permitted page",
+        "inspect headings and navigation",
+        "record relevant route"
+      ],
+      "verification": "Correct page and source URL",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/search-inside-a-website",
+      "category": "web-navigation",
+      "title": "Search inside a website",
+      "steps": [
+        "Use site search or site: query",
+        "filter results",
+        "open exact relevant page",
+        "verify against original"
+      ],
+      "verification": "Direct link and matching evidence",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/fill-an-online-form",
+      "category": "web-navigation",
+      "title": "Fill an online form",
+      "steps": [
+        "Determine required fields",
+        "obtain user-approved values",
+        "fill through labeled controls",
+        "validate preview before submit"
+      ],
+      "verification": "Submission receipt only after actual confirmation",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/download-an-authorized-file",
+      "category": "web-navigation",
+      "title": "Download an authorized file",
+      "steps": [
+        "Confirm legal access and exact asset",
+        "use site's supported download",
+        "verify file format and integrity",
+        "place in user workspace"
+      ],
+      "verification": "Correct file and source recorded",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/upload-a-file",
+      "category": "web-navigation",
+      "title": "Upload a file",
+      "steps": [
+        "Confirm destination and permissions",
+        "select validated file",
+        "upload",
+        "verify server acknowledgement and content"
+      ],
+      "verification": "File visible in destination",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/navigate-a-multi-step-workflow",
+      "category": "web-navigation",
+      "title": "Navigate a multi-step workflow",
+      "steps": [
+        "Identify current state",
+        "map required steps",
+        "use stable labels",
+        "recover from errors without double submission"
+      ],
+      "verification": "Final verified destination",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/login-to-a-service",
+      "category": "web-navigation",
+      "title": "Login to a service",
+      "steps": [
+        "Use permitted authenticated connector/session",
+        "confirm correct account",
+        "avoid capturing credentials",
+        "verify session without exposing token"
+      ],
+      "verification": "Account identity confirmed",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/search-for-documentation",
+      "category": "web-navigation",
+      "title": "Search for documentation",
+      "steps": [
+        "Detect software and version",
+        "open official docs index",
+        "search method/API",
+        "verify current syntax"
+      ],
+      "verification": "Relevant documentation link",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/compare-websites",
+      "category": "web-navigation",
+      "title": "Compare websites",
+      "steps": [
+        "Define comparable fields",
+        "inspect each live site",
+        "note location/time constraints",
+        "record references"
+      ],
+      "verification": "Comparable source table",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "web-navigation/handle-a-blocked-page",
+      "category": "web-navigation",
+      "title": "Handle a blocked page",
+      "steps": [
+        "Identify permission, captcha or timeout",
+        "do not bypass access barriers",
+        "request authorized access or alternate official source"
+      ],
+      "verification": "Transparent blocked reason",
+      "source_ids": [
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/draft-a-professional-email",
+      "category": "communications",
+      "title": "Draft a professional email",
+      "steps": [
+        "Identify recipient and outcome",
+        "extract only authorized facts",
+        "write concise subject and body",
+        "proofread"
+      ],
+      "verification": "Complete draft with correct claims",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/send-an-email",
+      "category": "communications",
+      "title": "Send an email",
+      "steps": [
+        "Draft and resolve recipients",
+        "ask approval when needed",
+        "send through connected authorized mail tool",
+        "verify sent status"
+      ],
+      "verification": "Sent-message ID confirmed",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/find-an-old-email",
+      "category": "communications",
+      "title": "Find an old email",
+      "steps": [
+        "Search sender, keywords and timeframe",
+        "open matching thread",
+        "verify sender and date",
+        "report result"
+      ],
+      "verification": "Exact message link",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/summarize-an-inbox",
+      "category": "communications",
+      "title": "Summarize an inbox",
+      "steps": [
+        "Filter requested period",
+        "group threads by priority",
+        "distinguish actions vs FYI",
+        "protect private details"
+      ],
+      "verification": "Accurate action digest",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/reply-to-a-client",
+      "category": "communications",
+      "title": "Reply to a client",
+      "steps": [
+        "Read full thread",
+        "identify commitments",
+        "draft answer",
+        "verify facts and tone",
+        "send only with authorization"
+      ],
+      "verification": "Thread-specific reply",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/schedule-a-meeting",
+      "category": "communications",
+      "title": "Schedule a meeting",
+      "steps": [
+        "Resolve participants and timezone",
+        "check actual availability",
+        "propose slot",
+        "create invite with authorization"
+      ],
+      "verification": "Calendar event and invite confirmed",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/prepare-meeting-notes",
+      "category": "communications",
+      "title": "Prepare meeting notes",
+      "steps": [
+        "Gather agenda",
+        "record decisions and owners",
+        "separate open items",
+        "distribute approved notes"
+      ],
+      "verification": "Action owners and deadlines",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/translate-a-message",
+      "category": "communications",
+      "title": "Translate a message",
+      "steps": [
+        "Identify languages and context",
+        "translate faithfully",
+        "retain names, numbers and intent",
+        "back-check ambiguity"
+      ],
+      "verification": "Meaning preserved",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/write-support-complaint",
+      "category": "communications",
+      "title": "Write support complaint",
+      "steps": [
+        "Collect transaction IDs and evidence",
+        "describe reproducible issue",
+        "request precise investigation",
+        "redact secrets"
+      ],
+      "verification": "Clear support ticket",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "communications/create-an-faq-response",
+      "category": "communications",
+      "title": "Create an FAQ response",
+      "steps": [
+        "Analyze repeated query",
+        "extract verified policy",
+        "write reusable short answer",
+        "link official policy"
+      ],
+      "verification": "Policy-backed answer",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/create-a-report",
+      "category": "documents",
+      "title": "Create a report",
+      "steps": [
+        "Define audience and scope",
+        "outline sections",
+        "draft evidence-backed findings",
+        "proofread and export"
+      ],
+      "verification": "Complete readable file",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/summarize-a-pdf",
+      "category": "documents",
+      "title": "Summarize a PDF",
+      "steps": [
+        "Extract readable pages",
+        "preserve headings and source locations",
+        "summarize each section",
+        "flag unreadable pages"
+      ],
+      "verification": "Page-supported summary",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/convert-text-into-document",
+      "category": "documents",
+      "title": "Convert text into document",
+      "steps": [
+        "Normalize content",
+        "apply headings and styles",
+        "check pagination",
+        "export requested format"
+      ],
+      "verification": "Opens and layout correct",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/edit-an-existing-document",
+      "category": "documents",
+      "title": "Edit an existing document",
+      "steps": [
+        "Read full original",
+        "back up",
+        "change requested sections only",
+        "compare versions",
+        "export"
+      ],
+      "verification": "No unintended content loss",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/create-a-resume",
+      "category": "documents",
+      "title": "Create a resume",
+      "steps": [
+        "Collect approved experience",
+        "match role requirements",
+        "write truthful results",
+        "check ATS-friendly formatting"
+      ],
+      "verification": "Factual targeted resume",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/prepare-a-proposal",
+      "category": "documents",
+      "title": "Prepare a proposal",
+      "steps": [
+        "Capture client needs",
+        "define scope and deliverables",
+        "add timing and terms",
+        "verify numbers"
+      ],
+      "verification": "Proposal with acceptance criteria",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/extract-tables-from-docs",
+      "category": "documents",
+      "title": "Extract tables from docs",
+      "steps": [
+        "Locate correct tables",
+        "preserve row/column types",
+        "flag merged/ambiguous cells",
+        "validate counts"
+      ],
+      "verification": "Row and column parity",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/translate-a-document",
+      "category": "documents",
+      "title": "Translate a document",
+      "steps": [
+        "Identify style and terminology",
+        "translate sections",
+        "preserve names and tables",
+        "spot-check meaning"
+      ],
+      "verification": "Consistent translated layout",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/redact-a-document",
+      "category": "documents",
+      "title": "Redact a document",
+      "steps": [
+        "Identify sensitive fields",
+        "apply irreversible redaction",
+        "inspect output metadata and all pages",
+        "save copy"
+      ],
+      "verification": "Sensitive text not recoverable",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "documents/build-a-checklist",
+      "category": "documents",
+      "title": "Build a checklist",
+      "steps": [
+        "Extract goal",
+        "break into observable steps",
+        "order prerequisites",
+        "attach done criteria"
+      ],
+      "verification": "Every step testable",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/create-a-budget-workbook",
+      "category": "spreadsheets",
+      "title": "Create a budget workbook",
+      "steps": [
+        "Define periods and categories",
+        "enter inputs",
+        "add totals and scenario assumptions",
+        "reconcile totals"
+      ],
+      "verification": "Totals and formulas validated",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/clean-a-csv",
+      "category": "spreadsheets",
+      "title": "Clean a CSV",
+      "steps": [
+        "Inspect headers and encoding",
+        "normalize types",
+        "handle duplicates/nulls",
+        "compare row counts"
+      ],
+      "verification": "Data integrity report",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/analyze-sales-data",
+      "category": "spreadsheets",
+      "title": "Analyze sales data",
+      "steps": [
+        "Verify columns and dates",
+        "aggregate revenue and returns",
+        "compare segments",
+        "note missing data"
+      ],
+      "verification": "Reproducible calculations",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/build-a-dashboard",
+      "category": "spreadsheets",
+      "title": "Build a dashboard",
+      "steps": [
+        "Choose definitions and KPIs",
+        "connect reliable data",
+        "create simple charts",
+        "validate filters"
+      ],
+      "verification": "Figures match source",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/repair-a-formula",
+      "category": "spreadsheets",
+      "title": "Repair a formula",
+      "steps": [
+        "Reproduce wrong result",
+        "inspect cell references",
+        "fix cause",
+        "test edge cases"
+      ],
+      "verification": "Correct result on test cases",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/merge-spreadsheets",
+      "category": "spreadsheets",
+      "title": "Merge spreadsheets",
+      "steps": [
+        "Identify keys and schema",
+        "normalize formats",
+        "join with checks",
+        "inspect unmatched rows"
+      ],
+      "verification": "No silent data loss",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/create-invoice-sheet",
+      "category": "spreadsheets",
+      "title": "Create invoice sheet",
+      "steps": [
+        "Define items and rates",
+        "implement quantity and tax formulas",
+        "test discounts and rounding",
+        "export"
+      ],
+      "verification": "Invoice totals reconcile",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/forecast-cash-flow",
+      "category": "spreadsheets",
+      "title": "Forecast cash flow",
+      "steps": [
+        "Assemble actuals",
+        "document assumptions",
+        "build monthly inflow/outflow",
+        "test downside scenario"
+      ],
+      "verification": "Formula-backed runway",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/deduplicate-records",
+      "category": "spreadsheets",
+      "title": "Deduplicate records",
+      "steps": [
+        "Select identity key",
+        "separate true duplicates from similar names",
+        "merge approved duplicates",
+        "report deletions"
+      ],
+      "verification": "Unique key counts",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "spreadsheets/import-google-sheets-data",
+      "category": "spreadsheets",
+      "title": "Import Google Sheets data",
+      "steps": [
+        "Confirm account permissions",
+        "select exact sheet/range",
+        "read values/formulas as needed",
+        "validate freshness"
+      ],
+      "verification": "Correct sheet and range",
+      "source_ids": [
+        "sheets",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/create-a-presentation",
+      "category": "presentations",
+      "title": "Create a presentation",
+      "steps": [
+        "Identify audience and objective",
+        "outline narrative",
+        "design legible slides",
+        "verify speaker notes and export"
+      ],
+      "verification": "Slides render correctly",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/turn-report-into-slides",
+      "category": "presentations",
+      "title": "Turn report into slides",
+      "steps": [
+        "Extract thesis and key evidence",
+        "select suitable charts",
+        "shorten text",
+        "check source notes"
+      ],
+      "verification": "Main evidence preserved",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/design-title-slide",
+      "category": "presentations",
+      "title": "Design title slide",
+      "steps": [
+        "Choose message and brand",
+        "set focal hierarchy",
+        "check contrast",
+        "validate slide size"
+      ],
+      "verification": "Clear title on mobile",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/create-speaker-notes",
+      "category": "presentations",
+      "title": "Create speaker notes",
+      "steps": [
+        "Map each slide to spoken explanation",
+        "add timing and transition",
+        "verify factual claims"
+      ],
+      "verification": "Notes aligned to slides",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/convert-slides-to-pdf",
+      "category": "presentations",
+      "title": "Convert slides to PDF",
+      "steps": [
+        "Inspect layout and overflow",
+        "export PDF",
+        "review pages and links"
+      ],
+      "verification": "Accurate page export",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/update-an-existing-deck",
+      "category": "presentations",
+      "title": "Update an existing deck",
+      "steps": [
+        "Preserve theme and approved content",
+        "edit changed facts",
+        "inspect each edited slide",
+        "version file"
+      ],
+      "verification": "No broken layout",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/produce-training-slides",
+      "category": "presentations",
+      "title": "Produce training slides",
+      "steps": [
+        "Define skill outcomes",
+        "create short examples",
+        "add exercises and answers",
+        "test instructional flow"
+      ],
+      "verification": "Learner can follow exercise",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/create-a-pitch-deck",
+      "category": "presentations",
+      "title": "Create a pitch deck",
+      "steps": [
+        "Verify problem and audience",
+        "show evidence and product",
+        "state business assumptions",
+        "add clear ask"
+      ],
+      "verification": "No fabricated traction",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/build-chart-slide",
+      "category": "presentations",
+      "title": "Build chart slide",
+      "steps": [
+        "Validate dataset",
+        "choose scale and unit",
+        "label chart and source",
+        "test readability"
+      ],
+      "verification": "Data-equivalent visual",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "presentations/prepare-event-slides",
+      "category": "presentations",
+      "title": "Prepare event slides",
+      "steps": [
+        "Confirm schedule/speakers",
+        "design agenda and speaker cards",
+        "check spellings and accessibility"
+      ],
+      "verification": "Correct event information",
+      "source_ids": [
+        "workspace",
+        "mslearn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/generate-article-ideas",
+      "category": "content-writing",
+      "title": "Generate article ideas",
+      "steps": [
+        "Define reader persona",
+        "inspect search intent",
+        "cluster original ideas",
+        "rank by relevance not fabricated volume"
+      ],
+      "verification": "Nonduplicate useful topics",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/write-a-blog-post",
+      "category": "content-writing",
+      "title": "Write a blog post",
+      "steps": [
+        "Research original sources",
+        "outline answer",
+        "write in target voice",
+        "review citations and SEO basics"
+      ],
+      "verification": "Accurate publishable draft",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/draft-an-ad-free-newsletter",
+      "category": "content-writing",
+      "title": "Draft an ad-free newsletter",
+      "steps": [
+        "Select period",
+        "confirm factual updates",
+        "group useful insights",
+        "write clear subject and CTA"
+      ],
+      "verification": "Sources and date included",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/write-social-caption",
+      "category": "content-writing",
+      "title": "Write social caption",
+      "steps": [
+        "Identify platform and objective",
+        "use accurate hook",
+        "fit length and format",
+        "validate link and call to action"
+      ],
+      "verification": "Platform-suitable caption",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/create-website-copy",
+      "category": "content-writing",
+      "title": "Create website copy",
+      "steps": [
+        "Review product evidence",
+        "state clear benefits",
+        "avoid unsupported claims",
+        "add simple navigation and CTA"
+      ],
+      "verification": "Truthful copy",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/rewrite-for-tone",
+      "category": "content-writing",
+      "title": "Rewrite for tone",
+      "steps": [
+        "Read original and constraints",
+        "edit tone without inventing facts",
+        "compare preserved meaning"
+      ],
+      "verification": "Intent retained",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/write-faq-page",
+      "category": "content-writing",
+      "title": "Write FAQ page",
+      "steps": [
+        "Collect common questions",
+        "link verified policies",
+        "answer concisely",
+        "check navigation"
+      ],
+      "verification": "Questions resolved",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/create-multilingual-copy",
+      "category": "content-writing",
+      "title": "Create multilingual copy",
+      "steps": [
+        "Define market and cultural context",
+        "localize terminology",
+        "verify names/numbers",
+        "proofread both languages"
+      ],
+      "verification": "Equivalent meaning",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/generate-seo-metadata",
+      "category": "content-writing",
+      "title": "Generate SEO metadata",
+      "steps": [
+        "Read actual page",
+        "write unique title/description",
+        "match content",
+        "avoid keyword stuffing"
+      ],
+      "verification": "Metadata reflects page",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "content-writing/plan-editorial-calendar",
+      "category": "content-writing",
+      "title": "Plan editorial calendar",
+      "steps": [
+        "Set themes and cadence",
+        "map topics to owners",
+        "attach assets and deadlines",
+        "verify capacity"
+      ],
+      "verification": "Actionable schedule",
+      "source_ids": [
+        "google-seo",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/plan-youtube-video",
+      "category": "video-creator",
+      "title": "Plan YouTube video",
+      "steps": [
+        "Clarify audience and outcome",
+        "research verified angle",
+        "outline hook, chapters and CTA",
+        "define production assets"
+      ],
+      "verification": "Shoot-ready plan",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/research-video-topic",
+      "category": "video-creator",
+      "title": "Research video topic",
+      "steps": [
+        "Search primary sources and comparable creators",
+        "log claims and usage rights",
+        "build citation-backed beat sheet"
+      ],
+      "verification": "Claims traceable",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/write-video-script",
+      "category": "video-creator",
+      "title": "Write video script",
+      "steps": [
+        "Draft hook and structured sections",
+        "match runtime and voice",
+        "include b-roll cues",
+        "factual review"
+      ],
+      "verification": "Script fits target time",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/build-shot-list",
+      "category": "video-creator",
+      "title": "Build shot list",
+      "steps": [
+        "Convert script into scenes",
+        "specify framing, audio and assets",
+        "group by location",
+        "check missing footage"
+      ],
+      "verification": "Complete shot list",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/edit-long-form-video",
+      "category": "video-creator",
+      "title": "Edit long-form video",
+      "steps": [
+        "Ingest licensed media",
+        "assemble story",
+        "tighten pacing",
+        "mix audio",
+        "review export end to end"
+      ],
+      "verification": "No missing media or gaps",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/cut-shorts-from-livestream",
+      "category": "video-creator",
+      "title": "Cut Shorts from livestream",
+      "steps": [
+        "Get authorized source and timestamps",
+        "select complete idea",
+        "reframe 9:16",
+        "add legible captions",
+        "export and inspect"
+      ],
+      "verification": "Meaning intact and subtitles synced",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/create-youtube-thumbnail",
+      "category": "video-creator",
+      "title": "Create YouTube thumbnail",
+      "steps": [
+        "Define true video promise",
+        "create focal image and 2–5 word hook",
+        "test mobile size",
+        "export correct ratio"
+      ],
+      "verification": "Accurate readable thumbnail",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/publish-youtube-video",
+      "category": "video-creator",
+      "title": "Publish YouTube video",
+      "steps": [
+        "Check rights and final render",
+        "upload via Studio",
+        "set title, audience and checks",
+        "verify visibility and published URL"
+      ],
+      "verification": "Video live only after confirmation",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/audit-channel",
+      "category": "video-creator",
+      "title": "Audit channel",
+      "steps": [
+        "Gather accessible channel metrics",
+        "compare time windows fairly",
+        "diagnose packaging/content",
+        "give evidence-based actions"
+      ],
+      "verification": "Metrics dated and no fake analytics",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "video-creator/read-youtube-analytics",
+      "category": "video-creator",
+      "title": "Read YouTube Analytics",
+      "steps": [
+        "Select date range and content type",
+        "inspect impressions/CTR/watch time",
+        "compare relevant videos",
+        "flag missing metrics"
+      ],
+      "verification": "Correct metric interpretation",
+      "source_ids": [
+        "yt-upload",
+        "yt-analytics",
+        "ffmpeg"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/create-logo-concepts",
+      "category": "graphics-design",
+      "title": "Create logo concepts",
+      "steps": [
+        "Review original brand identity",
+        "sketch distinct concepts",
+        "inspect legibility and uniqueness",
+        "export vectors if supported"
+      ],
+      "verification": "Distinct usable marks",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/create-social-poster",
+      "category": "graphics-design",
+      "title": "Create social poster",
+      "steps": [
+        "Confirm names/date and image rights",
+        "establish hierarchy",
+        "check text contrast and safe areas",
+        "export dimensions"
+      ],
+      "verification": "Correct readable poster",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/resize-design",
+      "category": "graphics-design",
+      "title": "Resize design",
+      "steps": [
+        "Identify platform dimensions",
+        "recompose layout not stretch",
+        "inspect crops",
+        "export and compare"
+      ],
+      "verification": "Subject intact",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/remove-image-background",
+      "category": "graphics-design",
+      "title": "Remove image background",
+      "steps": [
+        "Use provided source photo",
+        "create clean alpha mask",
+        "inspect hair/edges",
+        "export transparent PNG"
+      ],
+      "verification": "No clipped foreground",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/create-brand-guide",
+      "category": "graphics-design",
+      "title": "Create brand guide",
+      "steps": [
+        "Collect approved marks and colors",
+        "define typography and spacing",
+        "show usage examples",
+        "document exceptions"
+      ],
+      "verification": "Reusable specs",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/design-app-icon",
+      "category": "graphics-design",
+      "title": "Design app icon",
+      "steps": [
+        "Simplify geometry",
+        "fit square safe zone",
+        "preview small sizes",
+        "export relevant resolution"
+      ],
+      "verification": "Recognizable at 32px",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/make-infographic",
+      "category": "graphics-design",
+      "title": "Make infographic",
+      "steps": [
+        "Verify figures",
+        "establish reading order",
+        "use accessible chart labels",
+        "cite original sources"
+      ],
+      "verification": "Data correct and readable",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/prepare-print-design",
+      "category": "graphics-design",
+      "title": "Prepare print design",
+      "steps": [
+        "Confirm trim, bleed and DPI",
+        "check text near edge",
+        "export print file",
+        "inspect proof"
+      ],
+      "verification": "Print specs met",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/design-stream-overlay",
+      "category": "graphics-design",
+      "title": "Design stream overlay",
+      "steps": [
+        "Map camera and chat zones",
+        "fit aspect ratio",
+        "prioritize legibility",
+        "test real stream preview"
+      ],
+      "verification": "No obstructed content",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "graphics-design/create-ui-mockup",
+      "category": "graphics-design",
+      "title": "Create UI mockup",
+      "steps": [
+        "Identify user journey",
+        "design consistent components",
+        "evaluate contrast and density",
+        "annotate interactions"
+      ],
+      "verification": "Actionable mockup",
+      "source_ids": [
+        "workspace",
+        "mdn"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/clean-podcast-audio",
+      "category": "audio-media",
+      "title": "Clean podcast audio",
+      "steps": [
+        "Obtain authorized audio",
+        "analyze noise and clipping",
+        "process lightly",
+        "compare reference",
+        "export"
+      ],
+      "verification": "Speech natural and clear",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/transcribe-recording",
+      "category": "audio-media",
+      "title": "Transcribe recording",
+      "steps": [
+        "Verify speech and language",
+        "transcribe with timestamps",
+        "correct names manually",
+        "mark inaudible parts"
+      ],
+      "verification": "Accurate timestamped transcript",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/translate-subtitles",
+      "category": "audio-media",
+      "title": "Translate subtitles",
+      "steps": [
+        "Preserve timing",
+        "translate meaning not literal artifacts",
+        "fit reading speed",
+        "proofread"
+      ],
+      "verification": "Subtitle timing and meaning correct",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/generate-voiceover-script",
+      "category": "audio-media",
+      "title": "Generate voiceover script",
+      "steps": [
+        "Match audience and duration",
+        "add pronunciation marks",
+        "read aloud",
+        "refine pacing"
+      ],
+      "verification": "Readable timed script",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/sync-dubbed-dialogue",
+      "category": "audio-media",
+      "title": "Sync dubbed dialogue",
+      "steps": [
+        "Segment speakers",
+        "translate for duration",
+        "maintain speaker assignment",
+        "align and review each segment"
+      ],
+      "verification": "Lip/timing errors documented",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/convert-audio-format",
+      "category": "audio-media",
+      "title": "Convert audio format",
+      "steps": [
+        "Inspect codec, channels and bitrate",
+        "choose supported output",
+        "convert",
+        "probe and play"
+      ],
+      "verification": "File opens and duration preserved",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/normalize-loudness",
+      "category": "audio-media",
+      "title": "Normalize loudness",
+      "steps": [
+        "Measure integrated level",
+        "set platform target conservatively",
+        "inspect peaks",
+        "replay"
+      ],
+      "verification": "No clipping",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/extract-audio-from-video",
+      "category": "audio-media",
+      "title": "Extract audio from video",
+      "steps": [
+        "Check source rights",
+        "select audio stream",
+        "extract without unwanted reencode when possible",
+        "compare duration"
+      ],
+      "verification": "Correct complete audio",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/add-captions",
+      "category": "audio-media",
+      "title": "Add captions",
+      "steps": [
+        "Generate timed transcript",
+        "fix names and breaks",
+        "enforce safe area",
+        "preview all cuts"
+      ],
+      "verification": "Captions legible and synced",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "audio-media/create-podcast-episode-plan",
+      "category": "audio-media",
+      "title": "Create podcast episode plan",
+      "steps": [
+        "Research topic",
+        "segment interview and questions",
+        "add intro/outro",
+        "check rights and attribution"
+      ],
+      "verification": "Record-ready outline",
+      "source_ids": [
+        "ffmpeg",
+        "yt-upload"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/audit-website-seo",
+      "category": "website-seo",
+      "title": "Audit website SEO",
+      "steps": [
+        "Crawl allowed pages",
+        "inspect titles, indexability and canonical",
+        "check internal linking and content",
+        "record prioritized findings"
+      ],
+      "verification": "Reproducible audit",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/check-indexing",
+      "category": "website-seo",
+      "title": "Check indexing",
+      "steps": [
+        "Identify canonical URL",
+        "use Search Console if authorized",
+        "inspect robots/noindex",
+        "verify live URL"
+      ],
+      "verification": "Documented index state",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/improve-page-speed",
+      "category": "website-seo",
+      "title": "Improve page speed",
+      "steps": [
+        "Capture baseline metrics",
+        "profile biggest bottleneck",
+        "apply minimal change",
+        "retest same device"
+      ],
+      "verification": "Before-after evidence",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/set-metadata",
+      "category": "website-seo",
+      "title": "Set metadata",
+      "steps": [
+        "Inspect actual page text",
+        "add unique title and description",
+        "validate rendered HTML",
+        "check preview"
+      ],
+      "verification": "Consistent metadata",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/add-structured-data",
+      "category": "website-seo",
+      "title": "Add structured data",
+      "steps": [
+        "Match eligible schema to visible page",
+        "generate valid JSON-LD",
+        "validate with rich results tool",
+        "inspect warnings"
+      ],
+      "verification": "Valid schema with no fabricated values",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/fix-broken-links",
+      "category": "website-seo",
+      "title": "Fix broken links",
+      "steps": [
+        "Crawl internal routes",
+        "validate 4xx/redirects",
+        "repair source links",
+        "recrawl"
+      ],
+      "verification": "Links resolve",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/set-sitemap-and-robots",
+      "category": "website-seo",
+      "title": "Set sitemap and robots",
+      "steps": [
+        "Inventory public routes",
+        "exclude sensitive pages",
+        "generate correct sitemap",
+        "validate robots semantics"
+      ],
+      "verification": "URLs and directives correct",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/set-up-analytics",
+      "category": "website-seo",
+      "title": "Set up analytics",
+      "steps": [
+        "Clarify privacy/consent",
+        "add approved tracking",
+        "test events without PII",
+        "verify reports"
+      ],
+      "verification": "Correct consented events",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/create-landing-page",
+      "category": "website-seo",
+      "title": "Create landing page",
+      "steps": [
+        "Define offer and proof",
+        "implement responsive design",
+        "test form and accessibility",
+        "validate analytics"
+      ],
+      "verification": "Working conversion journey",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "website-seo/audit-accessibility",
+      "category": "website-seo",
+      "title": "Audit accessibility",
+      "steps": [
+        "Check keyboard, alt text and contrast",
+        "run automated scans",
+        "manually test key journeys",
+        "retest fixes"
+      ],
+      "verification": "Evidence-backed findings",
+      "source_ids": [
+        "google-seo",
+        "mdn",
+        "analytics"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/build-responsive-page",
+      "category": "frontend-development",
+      "title": "Build responsive page",
+      "steps": [
+        "Define breakpoints and content",
+        "implement semantic HTML/CSS",
+        "test mobile and desktop",
+        "inspect overflow"
+      ],
+      "verification": "No clipping",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/implement-form",
+      "category": "frontend-development",
+      "title": "Implement form",
+      "steps": [
+        "Define schema and errors",
+        "validate both client/server",
+        "test empty and malicious inputs",
+        "verify submission"
+      ],
+      "verification": "Accessible safe form",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/fix-broken-button",
+      "category": "frontend-development",
+      "title": "Fix broken button",
+      "steps": [
+        "Reproduce click failure",
+        "trace handler and network",
+        "fix root cause",
+        "rerun interaction tests"
+      ],
+      "verification": "Actual action succeeds",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/improve-ui-performance",
+      "category": "frontend-development",
+      "title": "Improve UI performance",
+      "steps": [
+        "Profile load and long tasks",
+        "isolate bottleneck",
+        "optimize smallest component",
+        "measure again"
+      ],
+      "verification": "Measurable improvement",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/implement-login-ui",
+      "category": "frontend-development",
+      "title": "Implement login UI",
+      "steps": [
+        "Connect real auth contract",
+        "handle loading/errors safely",
+        "test valid and invalid sessions",
+        "check navigation"
+      ],
+      "verification": "Correct session states",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/build-browser-workspace",
+      "category": "frontend-development",
+      "title": "Build browser workspace",
+      "steps": [
+        "Verify embedded browser capabilities",
+        "implement supported navigation",
+        "isolate permissions",
+        "run realistic browse tests"
+      ],
+      "verification": "No simulated capability",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/implement-dark-mode",
+      "category": "frontend-development",
+      "title": "Implement dark mode",
+      "steps": [
+        "Define tokens",
+        "apply system/user preference",
+        "test contrasts and persistence",
+        "verify all screens"
+      ],
+      "verification": "Consistent colors",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/integrate-accessible-navigation",
+      "category": "frontend-development",
+      "title": "Integrate accessible navigation",
+      "steps": [
+        "Map routes",
+        "use semantic links and focus",
+        "test back and keyboard",
+        "prevent dead links"
+      ],
+      "verification": "All routes accessible",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/add-file-upload",
+      "category": "frontend-development",
+      "title": "Add file upload",
+      "steps": [
+        "Validate MIME/size server side",
+        "stream to authorized storage",
+        "check progress and errors",
+        "inspect saved file"
+      ],
+      "verification": "Real upload tested",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "frontend-development/create-pwa",
+      "category": "frontend-development",
+      "title": "Create PWA",
+      "steps": [
+        "Configure manifest and caching safely",
+        "handle updates",
+        "test offline limitations",
+        "install and launch"
+      ],
+      "verification": "Actual install behavior verified",
+      "source_ids": [
+        "mdn",
+        "github-flow",
+        "playwright"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/design-api-endpoint",
+      "category": "backend-development",
+      "title": "Design API endpoint",
+      "steps": [
+        "Define request and response schema",
+        "implement auth/validation",
+        "add errors and rate limits",
+        "integration test"
+      ],
+      "verification": "Contract tests pass",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/integrate-third-party-api",
+      "category": "backend-development",
+      "title": "Integrate third-party API",
+      "steps": [
+        "Read official docs and limits",
+        "keep keys server-only",
+        "implement retries and errors",
+        "test sandbox then live"
+      ],
+      "verification": "Live responses distinguished from mocks",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/add-background-job",
+      "category": "backend-development",
+      "title": "Add background job",
+      "steps": [
+        "Define idempotency and queue",
+        "implement retries and dead-letter",
+        "test restart",
+        "verify status"
+      ],
+      "verification": "No duplicate side effects",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/debug-server-failure",
+      "category": "backend-development",
+      "title": "Debug server failure",
+      "steps": [
+        "Reproduce request",
+        "correlate logs and trace",
+        "isolate failing dependency",
+        "patch and regression test"
+      ],
+      "verification": "Root cause documented",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/optimize-database-query",
+      "category": "backend-development",
+      "title": "Optimize database query",
+      "steps": [
+        "Capture explain plan",
+        "add suitable index or shape",
+        "benchmark realistic data",
+        "verify permissions"
+      ],
+      "verification": "Faster with same results",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/implement-webhooks",
+      "category": "backend-development",
+      "title": "Implement webhooks",
+      "steps": [
+        "Validate signature and timestamp",
+        "deduplicate event IDs",
+        "process transactionally",
+        "test replay"
+      ],
+      "verification": "Secure idempotent handler",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/create-file-processing-api",
+      "category": "backend-development",
+      "title": "Create file-processing API",
+      "steps": [
+        "Restrict format/size",
+        "process safely",
+        "write isolated output",
+        "test malformed input"
+      ],
+      "verification": "No unsafe file paths",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/build-provider-router",
+      "category": "backend-development",
+      "title": "Build provider router",
+      "steps": [
+        "Define eligibility and budget",
+        "limit fallback",
+        "preserve security and consent",
+        "test failures"
+      ],
+      "verification": "Correct fail-closed routing",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/implement-audit-logging",
+      "category": "backend-development",
+      "title": "Implement audit logging",
+      "steps": [
+        "Define minimal useful event",
+        "remove secrets and personal text",
+        "enforce access and retention",
+        "test"
+      ],
+      "verification": "Sensitive data excluded",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "backend-development/deploy-serverless-function",
+      "category": "backend-development",
+      "title": "Deploy serverless function",
+      "steps": [
+        "Check platform contract",
+        "package dependencies",
+        "set scoped config",
+        "deploy staging",
+        "inspect real request/logs"
+      ],
+      "verification": "Verified deployed endpoint",
+      "source_ids": [
+        "python",
+        "netlify-functions",
+        "owasp"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/create-database-schema",
+      "category": "databases-auth",
+      "title": "Create database schema",
+      "steps": [
+        "Model entities and access",
+        "write versioned migration",
+        "execute staging",
+        "verify constraints and rollback"
+      ],
+      "verification": "Actual migration success",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/enable-rls",
+      "category": "databases-auth",
+      "title": "Enable RLS",
+      "steps": [
+        "Identify roles and grants",
+        "revoke excess privileges",
+        "create tenant-scoped policies",
+        "test anonymous and cross-user denial"
+      ],
+      "verification": "Isolation tests pass",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/connect-supabase-memory",
+      "category": "databases-auth",
+      "title": "Connect Supabase memory",
+      "steps": [
+        "Provision separate authorized project",
+        "apply exact migrations",
+        "store server-only keys",
+        "run live CRUD/isolation tests"
+      ],
+      "verification": "Records persist across sessions",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/encrypt-memory",
+      "category": "databases-auth",
+      "title": "Encrypt memory",
+      "steps": [
+        "Generate and back up key securely",
+        "encrypt authenticated payload",
+        "test decrypt and tamper detection",
+        "verify no plaintext logging"
+      ],
+      "verification": "Ciphertext and failure tests",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/set-up-google-login",
+      "category": "databases-auth",
+      "title": "Set up Google login",
+      "steps": [
+        "Configure OAuth callback and authorized domain",
+        "verify token subject/email claims",
+        "prevent account takeover",
+        "test real login"
+      ],
+      "verification": "Live OAuth flow passes",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/set-up-password-reset",
+      "category": "databases-auth",
+      "title": "Set up password reset",
+      "steps": [
+        "Configure email delivery",
+        "generate short-lived single-use token",
+        "test expiry/replay",
+        "verify login with new password"
+      ],
+      "verification": "Actual email and reset works",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/implement-account-deletion",
+      "category": "databases-auth",
+      "title": "Implement account deletion",
+      "steps": [
+        "Map records/backups",
+        "authorize deletion",
+        "remove active data/indexes",
+        "verify other tenants intact"
+      ],
+      "verification": "Deletion evidence and retention disclosure",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/test-memory-isolation",
+      "category": "databases-auth",
+      "title": "Test memory isolation",
+      "steps": [
+        "Create two distinct accounts",
+        "write distinct records",
+        "query forged IDs and owner scope",
+        "verify denial"
+      ],
+      "verification": "Zero cross-account leakage",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/create-database-backup",
+      "category": "databases-auth",
+      "title": "Create database backup",
+      "steps": [
+        "Back up encrypted DB and key separately",
+        "test restore to isolated environment",
+        "verify record checksums"
+      ],
+      "verification": "Restore rehearsal passed",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "databases-auth/review-secret-storage",
+      "category": "databases-auth",
+      "title": "Review secret storage",
+      "steps": [
+        "Inventory required keys",
+        "move to server-side secret store",
+        "rotate compromised credentials",
+        "inspect logs/code for leakage"
+      ],
+      "verification": "No public secrets",
+      "source_ids": [
+        "supabase-auth",
+        "supabase-rls",
+        "netlify-env"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/recover-git-repository",
+      "category": "git-devops",
+      "title": "Recover Git repository",
+      "steps": [
+        "Identify canonical remote/branch",
+        "preserve existing work",
+        "restore bundle",
+        "compare history and tree",
+        "run checks"
+      ],
+      "verification": "Correct HEAD and clean verified state",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/create-repair-branch",
+      "category": "git-devops",
+      "title": "Create repair branch",
+      "steps": [
+        "Check status",
+        "back up uncommitted work",
+        "branch from verified HEAD",
+        "record baseline"
+      ],
+      "verification": "No lost changes",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/review-changes",
+      "category": "git-devops",
+      "title": "Review changes",
+      "steps": [
+        "Compare diff to requirements",
+        "inspect tests and security",
+        "request fixes",
+        "approve only verified changes"
+      ],
+      "verification": "Review references exact commit",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/commit-validated-fix",
+      "category": "git-devops",
+      "title": "Commit validated fix",
+      "steps": [
+        "Reproduce bug",
+        "apply minimal patch",
+        "run targeted and regression tests",
+        "commit only relevant files"
+      ],
+      "verification": "SHA with passing evidence",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/open-pull-request",
+      "category": "git-devops",
+      "title": "Open pull request",
+      "steps": [
+        "Push dedicated branch with authorization",
+        "describe diff and tests",
+        "request review",
+        "avoid auto-merge"
+      ],
+      "verification": "Correct target branch",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/configure-ci",
+      "category": "git-devops",
+      "title": "Configure CI",
+      "steps": [
+        "Select required checks",
+        "use pinned/controlled dependencies",
+        "run clean build",
+        "test failed job reporting"
+      ],
+      "verification": "CI run green",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/prepare-staging-deploy",
+      "category": "git-devops",
+      "title": "Prepare staging deploy",
+      "steps": [
+        "Confirm site/branch",
+        "configure isolated secrets and DB",
+        "deploy actual current commit",
+        "run smoke tests"
+      ],
+      "verification": "Staging URL matches SHA",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/deploy-production",
+      "category": "git-devops",
+      "title": "Deploy production",
+      "steps": [
+        "Confirm user authorization and rollback",
+        "deploy verified source",
+        "smoke-test auth/data/routes",
+        "record evidence"
+      ],
+      "verification": "Live verified deploy ID",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/rollback-deployment",
+      "category": "git-devops",
+      "title": "Rollback deployment",
+      "steps": [
+        "Identify last-known-good deploy",
+        "confirm data migration compatibility",
+        "restore deploy",
+        "test critical journeys"
+      ],
+      "verification": "Service restored safely",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "git-devops/inspect-failed-build",
+      "category": "git-devops",
+      "title": "Inspect failed build",
+      "steps": [
+        "Read failing log",
+        "reproduce same build environment",
+        "fix root cause",
+        "rerun fresh clean build"
+      ],
+      "verification": "Build passes without hidden cache",
+      "source_ids": [
+        "github-flow",
+        "github-actions",
+        "netlify-deploy"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/test-signup-and-login",
+      "category": "qa-security",
+      "title": "Test signup and login",
+      "steps": [
+        "Prepare isolated test account",
+        "test success, failure, expiry, logout",
+        "inspect session boundaries"
+      ],
+      "verification": "Assertions and evidence",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/run-regression-tests",
+      "category": "qa-security",
+      "title": "Run regression tests",
+      "steps": [
+        "Start clean environment",
+        "execute suites",
+        "compare failed and skipped tests",
+        "fix regressions",
+        "rerun"
+      ],
+      "verification": "Honest test totals",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/test-mobile-ui",
+      "category": "qa-security",
+      "title": "Test mobile UI",
+      "steps": [
+        "Check real viewports",
+        "exercise nav/form/scroll",
+        "inspect screenshot and touch targets",
+        "fix defects"
+      ],
+      "verification": "No blocking UI defects",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/test-authorization",
+      "category": "qa-security",
+      "title": "Test authorization",
+      "steps": [
+        "Create two users and owner",
+        "attempt cross-user and unauthenticated reads/writes",
+        "verify forbidden results"
+      ],
+      "verification": "Unauthorized requests denied",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/review-secrets",
+      "category": "qa-security",
+      "title": "Review secrets",
+      "steps": [
+        "Inspect repository and build output",
+        "scan logs",
+        "check env scope",
+        "revoke exposed key if found"
+      ],
+      "verification": "No known leaked credentials",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/review-dependencies",
+      "category": "qa-security",
+      "title": "Review dependencies",
+      "steps": [
+        "Generate inventory",
+        "check known advisories",
+        "prioritize reachable vulnerabilities",
+        "update and retest"
+      ],
+      "verification": "Dependency risk log",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/fuzz-form-inputs",
+      "category": "qa-security",
+      "title": "Fuzz form inputs",
+      "steps": [
+        "Define permitted format",
+        "test size/encoding/invalid values",
+        "confirm safe errors",
+        "verify rate limit"
+      ],
+      "verification": "Invalid inputs rejected",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/test-backup-restore",
+      "category": "qa-security",
+      "title": "Test backup restore",
+      "steps": [
+        "Take controlled backup",
+        "restore into isolated target",
+        "validate schema/data/count",
+        "document recovery"
+      ],
+      "verification": "Recovery proven",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/perform-release-smoke-test",
+      "category": "qa-security",
+      "title": "Perform release smoke test",
+      "steps": [
+        "Check home, login, AI, memory, tools and logout",
+        "verify live URLs and status",
+        "record failure separately"
+      ],
+      "verification": "Real E2E evidence",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "qa-security/evaluate-content-safety",
+      "category": "qa-security",
+      "title": "Evaluate content safety",
+      "steps": [
+        "Build representative benign and harmful inputs",
+        "verify boundaries and refusal behavior",
+        "log redacted failures"
+      ],
+      "verification": "Reproducible guardrail coverage",
+      "source_ids": [
+        "owasp",
+        "playwright",
+        "supabase-rls"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/organize-files",
+      "category": "files-data",
+      "title": "Organize files",
+      "steps": [
+        "Inventory destination and names",
+        "classify by project",
+        "deduplicate by hash",
+        "move with rollback plan"
+      ],
+      "verification": "No missing files",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/find-document",
+      "category": "files-data",
+      "title": "Find document",
+      "steps": [
+        "Search title and content",
+        "filter owner/date",
+        "inspect candidate",
+        "return exact reference"
+      ],
+      "verification": "Correct document",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/back-up-project-folder",
+      "category": "files-data",
+      "title": "Back up project folder",
+      "steps": [
+        "Inventory source",
+        "archive with history and checksum",
+        "store in approved destination",
+        "test extraction"
+      ],
+      "verification": "Recoverable archive",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/compare-two-archives",
+      "category": "files-data",
+      "title": "Compare two archives",
+      "steps": [
+        "List entries safely",
+        "compare normalized hashes and Git commits",
+        "explain real differences"
+      ],
+      "verification": "Diff report with provenance",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/convert-file-format",
+      "category": "files-data",
+      "title": "Convert file format",
+      "steps": [
+        "Identify exact formats",
+        "choose safe parser",
+        "convert copy",
+        "verify content and layout"
+      ],
+      "verification": "Valid output format",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/extract-pdf-text",
+      "category": "files-data",
+      "title": "Extract PDF text",
+      "steps": [
+        "Prefer parsed content",
+        "inspect page order/tables",
+        "identify missing image-only pages",
+        "report gaps"
+      ],
+      "verification": "Page-aligned extraction",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/merge-pdfs",
+      "category": "files-data",
+      "title": "Merge PDFs",
+      "steps": [
+        "Check source and order",
+        "merge authorized copies",
+        "inspect page sequence and size",
+        "export"
+      ],
+      "verification": "All pages accounted for",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/detect-duplicate-assets",
+      "category": "files-data",
+      "title": "Detect duplicate assets",
+      "steps": [
+        "Hash files",
+        "group identical binaries",
+        "visually inspect near-duplicates",
+        "delete only approved copies"
+      ],
+      "verification": "Exact duplicates identified",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/make-project-handoff",
+      "category": "files-data",
+      "title": "Make project handoff",
+      "steps": [
+        "List source and entrypoint",
+        "record branches, tests, dependencies and blockers",
+        "package without secrets"
+      ],
+      "verification": "Reproducible handoff",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "files-data/index-knowledge-documents",
+      "category": "files-data",
+      "title": "Index knowledge documents",
+      "steps": [
+        "Confirm rights",
+        "save provenance/license",
+        "chunk by section",
+        "deduplicate and mark candidate",
+        "authorize promotion"
+      ],
+      "verification": "Searchable scoped records",
+      "source_ids": [
+        "drive",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/research-market-demand",
+      "category": "commerce-business",
+      "title": "Research market demand",
+      "steps": [
+        "Define audience and geography",
+        "review reliable signals",
+        "compare substitutes",
+        "separate assumptions from counts"
+      ],
+      "verification": "Evidence-backed opportunity",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/build-pricing-model",
+      "category": "commerce-business",
+      "title": "Build pricing model",
+      "steps": [
+        "Calculate direct/variable costs",
+        "model tiers and margins",
+        "test realistic scenarios",
+        "disclose assumptions"
+      ],
+      "verification": "Reconciled pricing sheet",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/create-service-package",
+      "category": "commerce-business",
+      "title": "Create service package",
+      "steps": [
+        "Define scope, revision policy and deliverables",
+        "cost effort",
+        "document exclusions",
+        "create listing"
+      ],
+      "verification": "Unambiguous offer",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/create-client-invoice",
+      "category": "commerce-business",
+      "title": "Create client invoice",
+      "steps": [
+        "Confirm quantities and rates",
+        "calculate totals/discount/tax",
+        "verify recipient details",
+        "export"
+      ],
+      "verification": "Correct invoice",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/set-up-checkout",
+      "category": "commerce-business",
+      "title": "Set up checkout",
+      "steps": [
+        "Select approved provider and region",
+        "implement hosted test checkout",
+        "verify webhooks and refunds",
+        "switch live only after approval"
+      ],
+      "verification": "Payment E2E passed",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/answer-customer-inquiry",
+      "category": "commerce-business",
+      "title": "Answer customer inquiry",
+      "steps": [
+        "Read customer question",
+        "check actual terms",
+        "respond clearly",
+        "record follow-up"
+      ],
+      "verification": "Accurate reply",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/prepare-sales-report",
+      "category": "commerce-business",
+      "title": "Prepare sales report",
+      "steps": [
+        "Reconcile transactions/refunds",
+        "aggregate by period",
+        "explain variances",
+        "verify totals"
+      ],
+      "verification": "Source-linked report",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/analyze-conversion",
+      "category": "commerce-business",
+      "title": "Analyze conversion",
+      "steps": [
+        "Define denominator and funnel",
+        "inspect consented analytics",
+        "compare dates and segments",
+        "identify tests"
+      ],
+      "verification": "Correct conversion definition",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/draft-product-faq",
+      "category": "commerce-business",
+      "title": "Draft product FAQ",
+      "steps": [
+        "Review real features and limits",
+        "define access and refund terms",
+        "write plain answers",
+        "verify links"
+      ],
+      "verification": "No deceptive claims",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "commerce-business/create-launch-checklist",
+      "category": "commerce-business",
+      "title": "Create launch checklist",
+      "steps": [
+        "List legal/payment/support and infrastructure prerequisites",
+        "assign owners",
+        "run real journeys",
+        "confirm rollback"
+      ],
+      "verification": "Explicit go/no-go evidence",
+      "source_ids": [
+        "stripe",
+        "analytics",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/automate-repetitive-task",
+      "category": "automation",
+      "title": "Automate repetitive task",
+      "steps": [
+        "Document manual workflow",
+        "identify stable trigger and action",
+        "build smallest rule",
+        "test on sample",
+        "monitor errors"
+      ],
+      "verification": "One reliable automated run",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/create-recurring-digest",
+      "category": "automation",
+      "title": "Create recurring digest",
+      "steps": [
+        "Define sources and schedule",
+        "filter new items",
+        "summarize with references",
+        "verify delivery and duplicates"
+      ],
+      "verification": "Timed digest delivered",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/watch-for-condition-change",
+      "category": "automation",
+      "title": "Watch for condition change",
+      "steps": [
+        "Define measurable condition",
+        "pick allowed interval",
+        "compare new/previous state",
+        "alert only on change"
+      ],
+      "verification": "No false notifications",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/automate-file-organization",
+      "category": "automation",
+      "title": "Automate file organization",
+      "steps": [
+        "Define naming rules",
+        "handle conflicts and permissions",
+        "move test batch",
+        "validate rollback"
+      ],
+      "verification": "Correct structure",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/generate-report-on-schedule",
+      "category": "automation",
+      "title": "Generate report on schedule",
+      "steps": [
+        "Define query and freshness",
+        "run deterministic calculations",
+        "format and deliver",
+        "log failures"
+      ],
+      "verification": "Report reconciled",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/automate-browser-form",
+      "category": "automation",
+      "title": "Automate browser form",
+      "steps": [
+        "Use authorized session and semantic locators",
+        "validate fields",
+        "submit once",
+        "verify receipt"
+      ],
+      "verification": "No duplicate submissions",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/sync-two-systems",
+      "category": "automation",
+      "title": "Sync two systems",
+      "steps": [
+        "Map IDs and permissions",
+        "use incremental checkpoints",
+        "handle conflict policies",
+        "test both ways"
+      ],
+      "verification": "No lost or duplicated records",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/create-ci-release-workflow",
+      "category": "automation",
+      "title": "Create CI release workflow",
+      "steps": [
+        "Trigger on protected ref",
+        "run tests/build",
+        "publish artifact",
+        "require approval for production"
+      ],
+      "verification": "Traceable release",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/automate-email-triage",
+      "category": "automation",
+      "title": "Automate email triage",
+      "steps": [
+        "Search authorized inbox",
+        "label by clear rules",
+        "avoid destructive actions",
+        "audit sample"
+      ],
+      "verification": "Correct labels",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "automation/build-reusable-skill",
+      "category": "automation",
+      "title": "Build reusable skill",
+      "steps": [
+        "Write inputs, tools, steps and stopping conditions",
+        "test success/failure",
+        "version and document"
+      ],
+      "verification": "Repeatable task execution",
+      "source_ids": [
+        "github-actions",
+        "playwright",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/create-personal-to-do-list",
+      "category": "office-productivity",
+      "title": "Create personal to-do list",
+      "steps": [
+        "Capture obligations",
+        "group projects",
+        "add next actions and due dates",
+        "review conflicts"
+      ],
+      "verification": "Actionable prioritized list",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/organize-calendar",
+      "category": "office-productivity",
+      "title": "Organize calendar",
+      "steps": [
+        "Inspect existing events",
+        "classify commitments",
+        "resolve timezone overlaps",
+        "update authorized events"
+      ],
+      "verification": "No double bookings",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/prepare-agenda",
+      "category": "office-productivity",
+      "title": "Prepare agenda",
+      "steps": [
+        "Define outcomes and participants",
+        "group decisions",
+        "allocate time",
+        "distribute draft"
+      ],
+      "verification": "Actionable meeting plan",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/set-reminder",
+      "category": "office-productivity",
+      "title": "Set reminder",
+      "steps": [
+        "Identify exact item and desired date",
+        "schedule via available automation",
+        "verify task card"
+      ],
+      "verification": "Reminder actually scheduled",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/plan-weekly-work",
+      "category": "office-productivity",
+      "title": "Plan weekly work",
+      "steps": [
+        "Gather tasks and deadlines",
+        "estimate available blocks",
+        "sequence dependencies",
+        "retain buffer"
+      ],
+      "verification": "Feasible calendar",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/build-contact-list",
+      "category": "office-productivity",
+      "title": "Build contact list",
+      "steps": [
+        "Collect consented contact data",
+        "normalize fields",
+        "remove duplicates",
+        "restrict visibility"
+      ],
+      "verification": "Accurate contacts",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/generate-meeting-minutes",
+      "category": "office-productivity",
+      "title": "Generate meeting minutes",
+      "steps": [
+        "Use actual meeting notes",
+        "extract decisions and actions",
+        "verify attendee names",
+        "export"
+      ],
+      "verification": "Owners and dates correct",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/organize-shared-drive",
+      "category": "office-productivity",
+      "title": "Organize shared drive",
+      "steps": [
+        "Audit current hierarchy and shares",
+        "draft folder structure",
+        "move in safe batches",
+        "verify links"
+      ],
+      "verification": "Access preserved",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/create-template",
+      "category": "office-productivity",
+      "title": "Create template",
+      "steps": [
+        "Identify recurring document",
+        "isolate fixed vs dynamic fields",
+        "add validation notes",
+        "test copy"
+      ],
+      "verification": "Reusable template",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "office-productivity/prepare-status-update",
+      "category": "office-productivity",
+      "title": "Prepare status update",
+      "steps": [
+        "Compare planned vs completed evidence",
+        "identify blockers",
+        "state decisions needed",
+        "date the report"
+      ],
+      "verification": "No invented completion",
+      "source_ids": [
+        "workspace",
+        "gmail",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/create-study-plan",
+      "category": "education",
+      "title": "Create study plan",
+      "steps": [
+        "Identify syllabus and timeframe",
+        "divide topics",
+        "choose official resources",
+        "schedule retrieval practice"
+      ],
+      "verification": "Realistic syllabus coverage",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/explain-a-concept",
+      "category": "education",
+      "title": "Explain a concept",
+      "steps": [
+        "Define prior knowledge",
+        "use verified definition",
+        "show worked example",
+        "check misunderstanding"
+      ],
+      "verification": "Correct teach-back",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/generate-practice-quiz",
+      "category": "education",
+      "title": "Generate practice quiz",
+      "steps": [
+        "Identify learning objectives",
+        "write balanced questions",
+        "create answer rationale",
+        "fact-check"
+      ],
+      "verification": "Correct answers",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/summarize-lecture",
+      "category": "education",
+      "title": "Summarize lecture",
+      "steps": [
+        "Obtain notes/transcript with permission",
+        "group themes",
+        "retain formulas and definitions",
+        "list gaps"
+      ],
+      "verification": "Faithful study notes",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/prepare-lesson-plan",
+      "category": "education",
+      "title": "Prepare lesson plan",
+      "steps": [
+        "Define skill objective",
+        "sequence demonstration/practice",
+        "add assessment",
+        "adapt difficulty"
+      ],
+      "verification": "Measurable learning outcome",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/find-software-course",
+      "category": "education",
+      "title": "Find software course",
+      "steps": [
+        "Clarify skill/version",
+        "prioritize official curriculum",
+        "compare prerequisites",
+        "choose matching modules"
+      ],
+      "verification": "Applicable course links",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/create-flashcards",
+      "category": "education",
+      "title": "Create flashcards",
+      "steps": [
+        "Extract atomic facts from authorized source",
+        "avoid ambiguous prompts",
+        "attach source",
+        "test recall"
+      ],
+      "verification": "Accurate cards",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/teach-coding-example",
+      "category": "education",
+      "title": "Teach coding example",
+      "steps": [
+        "Define minimal program",
+        "implement and run",
+        "demonstrate input/output",
+        "cover error case"
+      ],
+      "verification": "Runnable example",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/create-revision-timetable",
+      "category": "education",
+      "title": "Create revision timetable",
+      "steps": [
+        "Identify exam dates and workload",
+        "spread practice",
+        "add review and rest",
+        "track progress"
+      ],
+      "verification": "Syllabus paced",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "education/evaluate-learning-progress",
+      "category": "education",
+      "title": "Evaluate learning progress",
+      "steps": [
+        "Use scored exercises",
+        "isolate persistent mistakes",
+        "revisit prerequisite",
+        "retest after revision"
+      ],
+      "verification": "Measured progress",
+      "source_ids": [
+        "mslearn",
+        "python",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/create-support-ticket",
+      "category": "customer-support",
+      "title": "Create support ticket",
+      "steps": [
+        "Collect exact error/time and nonsecret evidence",
+        "reproduce if possible",
+        "describe expected vs actual",
+        "ask action"
+      ],
+      "verification": "Actionable ticket",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/investigate-missing-payment",
+      "category": "customer-support",
+      "title": "Investigate missing payment",
+      "steps": [
+        "Gather receipt/reference/time",
+        "check account statement",
+        "distinguish duplicate screenshots",
+        "contact provider securely"
+      ],
+      "verification": "One transaction identity documented",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/reply-to-complaint",
+      "category": "customer-support",
+      "title": "Reply to complaint",
+      "steps": [
+        "Read history",
+        "acknowledge exact issue",
+        "verify policy and remedies",
+        "give clear next step"
+      ],
+      "verification": "Accurate resolution path",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/document-known-issue",
+      "category": "customer-support",
+      "title": "Document known issue",
+      "steps": [
+        "Reproduce and capture environment",
+        "add workaround if safe",
+        "track fixed version",
+        "verify before closure"
+      ],
+      "verification": "Reproducible issue",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/prepare-troubleshooting-guide",
+      "category": "customer-support",
+      "title": "Prepare troubleshooting guide",
+      "steps": [
+        "Identify symptoms",
+        "order nondestructive checks",
+        "isolate causes",
+        "verify resolution",
+        "include escalation"
+      ],
+      "verification": "Safe reproducible guide",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/classify-requests",
+      "category": "customer-support",
+      "title": "Classify requests",
+      "steps": [
+        "Define categories",
+        "categorize by intent and urgency without sensitive inference",
+        "spot-check sample"
+      ],
+      "verification": "Consistent triage",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/build-support-faq",
+      "category": "customer-support",
+      "title": "Build support FAQ",
+      "steps": [
+        "Group recurring questions",
+        "link current official docs",
+        "write short answers",
+        "date review"
+      ],
+      "verification": "Current support responses",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/escalate-incident",
+      "category": "customer-support",
+      "title": "Escalate incident",
+      "steps": [
+        "Confirm business impact",
+        "preserve evidence",
+        "identify authorized owner",
+        "communicate timeline without false promises"
+      ],
+      "verification": "Incident recorded",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/verify-refund-status",
+      "category": "customer-support",
+      "title": "Verify refund status",
+      "steps": [
+        "Obtain approved transaction metadata",
+        "check payment provider",
+        "reconcile status",
+        "respond with facts"
+      ],
+      "verification": "Correct refund state",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "customer-support/close-support-case",
+      "category": "customer-support",
+      "title": "Close support case",
+      "steps": [
+        "Verify user-facing outcome",
+        "record evidence and follow-up",
+        "close only after confirmed resolution"
+      ],
+      "verification": "Actual resolution verified",
+      "source_ids": [
+        "gmail",
+        "workspace"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/diagnose-app-crash",
+      "category": "local-computing",
+      "title": "Diagnose app crash",
+      "steps": [
+        "Capture app/OS versions and reproducible steps",
+        "inspect permitted logs",
+        "isolate failing module",
+        "test clean launch"
+      ],
+      "verification": "Root cause evidence",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/build-windows-installer",
+      "category": "local-computing",
+      "title": "Build Windows installer",
+      "steps": [
+        "Compile reproducibly",
+        "bundle required runtimes",
+        "install on clean VM",
+        "launch and uninstall test"
+      ],
+      "verification": "Working installer",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/build-android-apk",
+      "category": "local-computing",
+      "title": "Build Android APK",
+      "steps": [
+        "Verify SDK/project",
+        "run Gradle build",
+        "install on test device",
+        "inspect permissions and launch"
+      ],
+      "verification": "Real APK launches",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/check-pc-capabilities",
+      "category": "local-computing",
+      "title": "Check PC capabilities",
+      "steps": [
+        "Read CPU/GPU/RAM specs",
+        "compare official app requirements",
+        "note driver/version caveats",
+        "avoid unsupported FPS estimates"
+      ],
+      "verification": "Transparent compatibility",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/backup-a-computer",
+      "category": "local-computing",
+      "title": "Backup a computer",
+      "steps": [
+        "Choose approved encrypted destination",
+        "inventory user files",
+        "perform backup",
+        "restore sample"
+      ],
+      "verification": "Verified backup",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/fix-network-issue",
+      "category": "local-computing",
+      "title": "Fix network issue",
+      "steps": [
+        "Diagnose scope and physical connection",
+        "check DNS/router",
+        "test trusted endpoint",
+        "change smallest setting"
+      ],
+      "verification": "Connectivity retested",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/install-software-safely",
+      "category": "local-computing",
+      "title": "Install software safely",
+      "steps": [
+        "Obtain official release",
+        "verify publisher/hash when available",
+        "inspect requested permissions",
+        "install and launch"
+      ],
+      "verification": "Valid source and launch",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/optimize-startup",
+      "category": "local-computing",
+      "title": "Optimize startup",
+      "steps": [
+        "Inventory startup services",
+        "disable only nonessential items",
+        "benchmark and verify required apps"
+      ],
+      "verification": "Improved boot without breakage",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/recover-corrupted-project",
+      "category": "local-computing",
+      "title": "Recover corrupted project",
+      "steps": [
+        "Copy original read-only",
+        "inspect archive/history",
+        "restore last valid snapshot",
+        "compare content"
+      ],
+      "verification": "Recoverable valid project",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "local-computing/configure-local-privacy",
+      "category": "local-computing",
+      "title": "Configure local privacy",
+      "steps": [
+        "Inventory telemetry/login/cloud use",
+        "choose supported controls",
+        "test essential apps",
+        "document side effects"
+      ],
+      "verification": "Privacy setting verified",
+      "source_ids": [
+        "mslearn",
+        "docker"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/scope-software-project",
+      "category": "project-management",
+      "title": "Scope software project",
+      "steps": [
+        "Define user outcomes",
+        "inventory existing code",
+        "separate must-have from later",
+        "set acceptance tests"
+      ],
+      "verification": "Testable scope",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/plan-release-phases",
+      "category": "project-management",
+      "title": "Plan release phases",
+      "steps": [
+        "Map dependencies",
+        "deliver runnable core early",
+        "define tests per phase",
+        "maintain rollback"
+      ],
+      "verification": "Verifiable milestones",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/review-blockers",
+      "category": "project-management",
+      "title": "Review blockers",
+      "steps": [
+        "Collect failing evidence",
+        "separate external credentials from code defects",
+        "assign actions",
+        "prioritize unblock"
+      ],
+      "verification": "Clear blocker ledger",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/track-bug-backlog",
+      "category": "project-management",
+      "title": "Track bug backlog",
+      "steps": [
+        "Reproduce and classify issues",
+        "link logs/tests",
+        "deduplicate reports",
+        "prioritize severity"
+      ],
+      "verification": "Traceable issues",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/prepare-handoff",
+      "category": "project-management",
+      "title": "Prepare handoff",
+      "steps": [
+        "Identify canonical artifact",
+        "document commit and environment",
+        "list verified vs blocked",
+        "include recovery"
+      ],
+      "verification": "Accurate continuity",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/estimate-work",
+      "category": "project-management",
+      "title": "Estimate work",
+      "steps": [
+        "Break deliverables into measurable tasks",
+        "use past evidence",
+        "expose risks",
+        "avoid unsupported deadlines"
+      ],
+      "verification": "Assumptions visible",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/review-feature-parity",
+      "category": "project-management",
+      "title": "Review feature parity",
+      "steps": [
+        "Compare approved requirements to source and UI",
+        "test each important journey",
+        "label missing/stubbed"
+      ],
+      "verification": "Feature matrix",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/run-retrospective",
+      "category": "project-management",
+      "title": "Run retrospective",
+      "steps": [
+        "Compare intended and observed outcomes",
+        "trace causes",
+        "record reusable lessons",
+        "avoid blame"
+      ],
+      "verification": "Tested improvement actions",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/coordinate-contributors",
+      "category": "project-management",
+      "title": "Coordinate contributors",
+      "steps": [
+        "Assign owned boundaries",
+        "avoid same-file conflicts",
+        "review integration points",
+        "run shared regression"
+      ],
+      "verification": "No conflicting edits",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    },
+    {
+      "id": "project-management/release-acceptance",
+      "category": "project-management",
+      "title": "Release acceptance",
+      "steps": [
+        "Consolidate security, data, build and user journey evidence",
+        "check rollback",
+        "record explicit authorization"
+      ],
+      "verification": "Go/no-go documented",
+      "source_ids": [
+        "workspace",
+        "github-flow",
+        "sheets"
+      ],
+      "execution": "reference_playbook_not_automated",
+      "permission": "required_for_external_write_or_private_data",
+      "memory_policy": "public_generic_playbook_only_no_user_data",
+      "provenance": "Aethex original task outline; source links are references, not copied full text"
+    }
+  ],
+  "routing_policy": {
+    "intent": "use current task match as contextual guidance, not as proof of tool availability",
+    "source_urls": "cite only sources actually consulted in a run; catalog links alone are pointers",
+    "browser": "navigate only with installed authorized browser tool; a playbook cannot perform navigation itself",
+    "user_memory": "persist only with consent to actual isolated encrypted database; never treat this static file as user memory",
+    "unsafe_write": "require actual app permission; do not claim action succeeded without tool confirmation",
+    "currency": "recheck external docs and software versions at execution time",
+    "fallback": "if source inaccessible return link and honest limitation"
+  }
+}

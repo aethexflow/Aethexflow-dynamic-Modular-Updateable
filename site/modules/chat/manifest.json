@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "version": "1.1.0",
+  "enabled": true,
+  "entry": "index.mjs",
+  "id": "chat",
+  "title": "AethexFlow Brain",
+  "description": "AI conversation and script planning",
+  "order": 10,
+  "span": 2,
+  "capabilities": [
+    "chat",
+    "script-draft",
+    "model-selection",
+    "local-history",
+    "retry",
+    "regenerate",
+    "message-edit",
+    "token-metadata"
+  ],
+  "routes": [
+    "/chat/"
+  ],
+  "config": {
+    "endpoint": "/api/aethi-assistant"
+  }
+}

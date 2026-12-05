@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "text-tools",
+  "title": "Local text & JSON tools",
+  "order": 45,
+  "span": 1,
+  "enabled": true,
+  "version": "1.0.0",
+  "entry": "index.mjs",
+  "capabilities": [
+    "text-statistics",
+    "deduplicate-lines",
+    "format-json"
+  ],
+  "config": {}
+}

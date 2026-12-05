@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "enabled": true,
+  "entry": "index.mjs",
+  "id": "membership",
+  "title": "Membership",
+  "description": "Subscription and access activation",
+  "order": 30,
+  "span": 1,
+  "capabilities": [
+    "membership",
+    "subscription"
+  ],
+  "routes": [
+    "/membership/"
+  ],
+  "config": {
+    "endpoint": "/api/membership"
+  }
+}

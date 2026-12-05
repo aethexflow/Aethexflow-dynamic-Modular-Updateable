@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "theme": "system",
+  "columns": 2,
+  "brand": "AethexFlow",
+  "greeting": "Peace be upon you",
+  "description": "AethexFlow Brain · Aethi Executor",
+  "layout": [
+    "chat",
+    "preview",
+    "membership",
+    "connections",
+    "executor",
+    "text-tools",
+    "tools"
+  ]
+}
